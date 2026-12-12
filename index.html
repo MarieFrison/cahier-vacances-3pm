@@ -1,0 +1,1126 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cahier de vacances 3PM Français</title>
+<meta name="claude:search" content="Cahier de vacances interactif de français pour une classe de 3e Prépa-Métiers : autobiographie, écrits sur la guerre de 1914-1918, figures de style, poésie, sens et formation des mots, nature des mots, conjugaison, homophones, réécriture type brevet et quatre dictées audio auto-corrigées. Fiches Je retiens, exercices corrigés, diplôme et espace enseignant.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Comic+Neue:wght@400;700&display=swap">
+<style>
+/* VOICE: un vrai cahier de vacances : joyeux, rassurant, des exercices d'entraînement bien rangés, corrigés tout de suite.
+   IDEA: le cahier d'été qu'on achète au supermarché, version commerce : couverture, sommaire, pages quadrillées, intercalaires de couleur.
+   PICTURE: la couverture et ses gommettes de chapitre, puis la page Seyès avec sa marge rouge, ses encadrés « Je retiens » et ses exercices numérotés.
+   COLOUR and TYPE: couverture rouge tomate, papier blanc à carreaux bleus, une couleur par chapitre, surligneur jaune ; Comic Sans MS partout (Comic Neue si absente).
+   LAYOUT: couverture pleine largeur, puis une feuille centrée : sommaire, un chapitre par page, bilan à la fin. */
+:root{color-scheme:light dark;--bg:light-dark(#eef0f4,#121019);--paper:light-dark(#ffffff,#1f1c27);--soft:light-dark(#f5f3f8,#2a2633);--ink:light-dark(#1d1a26,#f2eef7);--mut:light-dark(#5f586c,#b8afc4);--line:light-dark(#e2dcea,#3b3446);--grid:light-dark(#dbe6f6,#2a3145);--margin:light-dark(#f3a3a3,#6b3434);--hl:light-dark(#fff3a6,#5a4d10);--red:#e5402a;--mint:#16b38a;--ok:light-dark(#178a55,#5fd39a);--ko:light-dark(#c9302c,#ff8a80);--c:#e5402a;--cs:light-dark(#fde9e5,#3a2220)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 "Comic Sans MS","Comic Relief","Comic Neue","Chalkboard SE",cursive;overflow-x:clip}
+h1,h2,h3,h4{font-family:"Comic Sans MS","Comic Relief","Comic Neue","Chalkboard SE",cursive;line-height:1.1;margin:0;text-wrap:balance}
+button,input{font:inherit;color:inherit}button{cursor:pointer}
+:focus-visible{outline:3px solid var(--mint);outline-offset:2px}
+.hand{font-family:"Comic Sans MS","Comic Relief","Comic Neue","Chalkboard SE",cursive}
+.scroll{overflow-x:auto}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.cover{--cv:#1e3a8a;background:var(--cv);background-image:repeating-linear-gradient(135deg,#ffffff08 0 2px,transparent 2px 9px),radial-gradient(circle at 92% 8%,#3b5bdb 0 160px,transparent 161px);color:#fff;position:relative;overflow:hidden;padding:clamp(22px,4vw,48px) max(5vw,16px) clamp(26px,4vw,44px)}
+.cover::after{content:"";position:absolute;left:0;top:0;bottom:0;width:clamp(14px,2.2vw,26px);background:repeating-linear-gradient(#0b1f5c 0 10px,#2b4fb8 10px 20px);opacity:.9}
+.mag{position:absolute;font-family:"Comic Sans MS","Comic Relief","Comic Neue","Chalkboard SE",cursive;font-weight:700;color:var(--mc);opacity:.9;transform:rotate(var(--mr));text-shadow:0 3px 0 #0003;pointer-events:none;animation:flo 6s ease-in-out infinite}
+@keyframes flo{50%{translate:0 -8px}}
+.cin3{position:relative;max-width:1180px;margin:0 auto;padding-left:clamp(10px,2vw,20px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(20px,4vw,48px);align-items:center}
+@media(max-width:820px){.cin3{grid-template-columns:1fr}}
+.label3{position:relative;background:#fffdf5;color:#1d1a26;border-radius:22px;padding:18px 22px 16px;box-shadow:0 10px 0 #0b1f5c55;border:3px solid #fffdf5;outline:2px dashed #1e3a8a;outline-offset:-10px;transform:rotate(-1.5deg);max-width:520px}
+.label3 .lt{font-family:"Comic Sans MS","Comic Relief","Comic Neue","Chalkboard SE",cursive;font-size:15px;font-weight:700;letter-spacing:.12em;color:#3b5bdb;text-transform:uppercase}
+.label3 h1{font-size:clamp(36px,5.4vw,62px);line-height:.95;margin:4px 0 2px;color:#1e3a8a}
+.label3 h1 span{display:block;font-size:.4em;color:#c2185b;margin-top:6px}
+.lrow{display:flex;gap:10px;align-items:baseline;border-bottom:2px dotted #b9c3e6;padding:6px 0 2px;font-size:15px}
+.lrow b{flex:none;width:72px;color:#5f586c;font-weight:800}
+.lrow span{font-family:"Comic Sans MS","Comic Relief","Comic Neue","Chalkboard SE",cursive;font-size:20px;color:#1d1a26}
+.label3 .owner{all:unset;display:flex;gap:10px;align-items:baseline;border-bottom:2px dotted #b9c3e6;padding:6px 0 2px}
+.label3 .owner label{flex:none;width:72px;color:#5f586c;font-weight:800;font-size:15px}
+.label3 .owner input{flex:1;border:0;background:none;font-family:"Comic Sans MS","Comic Relief","Comic Neue","Chalkboard SE",cursive;font-size:22px;color:#1d1a26;min-height:40px;padding:0}
+.label3 .owner input:focus-visible{outline:none;background:#fff3b0}
+.stamp{position:absolute;right:-14px;top:-26px;width:104px;height:104px;border-radius:50%;border:4px double #e03131;color:#e03131;display:grid;place-items:center;text-align:center;font-family:"Comic Sans MS","Comic Relief","Comic Neue","Chalkboard SE",cursive;font-weight:700;font-size:16px;line-height:1.05;transform:rotate(14deg);background:#fff5f5e6;animation:wob 5s ease-in-out infinite}
+@keyframes wob{50%{transform:rotate(6deg) scale(1.05)}}
+.side3 .ribbon{display:inline-block;background:#ffd447;color:#4a2a00;font-family:"Comic Sans MS","Comic Relief","Comic Neue","Chalkboard SE",cursive;font-weight:600;font-size:15px;padding:5px 14px;border-radius:8px;transform:rotate(-2deg);box-shadow:0 3px 0 #0003}
+.side3 .sub{margin:14px 0 0;max-width:48ch;color:#e7ecff;font-size:17.5px}
+.side3 .auth{margin:10px 0 0;font-size:16px;color:#c9d4ff}.side3 .auth b{color:#fff}
+.tot{display:flex;gap:6px;align-items:center;margin-top:12px;font-family:"Comic Sans MS","Comic Relief","Comic Neue","Chalkboard SE",cursive;font-weight:600;font-size:19px;color:#1e3a8a}
+.tot svg{width:24px;height:24px;color:#f2b70c}
+.stks{position:relative;max-width:1180px;margin:clamp(22px,3vw,34px) auto 0;padding-left:clamp(10px,2vw,20px);display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,180px),1fr));gap:12px}
+.stk{position:relative;border:0;border-radius:6px 16px 16px 6px;background:#fff;color:#1d1a26;padding:10px 12px 10px 18px;display:grid;grid-template-columns:auto 1fr;grid-template-rows:auto auto;column-gap:10px;align-items:center;text-align:left;box-shadow:0 5px 0 #0b1f5c66;border-left:8px solid var(--c);transition:transform .2s;animation:pop .5s cubic-bezier(.3,1.6,.5,1) both}
+.stk:nth-child(n){animation-delay:calc(var(--i,0)*.04s)}
+@keyframes pop{from{transform:translateY(16px);opacity:0}}
+.stk:hover{transform:translateY(-3px)}
+.sti{grid-row:1/3;width:42px;height:42px;border-radius:12px;background:var(--c);color:#fff;display:grid;place-items:center}
+.sti svg{width:24px;height:24px}
+.stn{position:absolute;right:8px;top:3px;font-family:"Comic Sans MS","Comic Relief","Comic Neue","Chalkboard SE",cursive;font-weight:700;color:var(--c);font-size:15px;opacity:.75}
+.stt{font-family:"Comic Sans MS","Comic Relief","Comic Neue","Chalkboard SE",cursive;font-weight:600;font-size:15px;line-height:1.1;padding-right:24px}
+.stp{font-size:13px;font-weight:800;color:#77708a}
+.stk .ok{position:absolute;right:-6px;top:-8px;width:28px;height:28px;border-radius:50%;background:var(--mint);color:#fff;display:grid;place-items:center;font-weight:800;border:3px solid #fff}
+@media(max-width:520px){.stamp{width:82px;height:82px;font-size:11.5px;right:-6px;top:-30px}.mag{display:none}}
+</style>
+<header class="cover" id="top">
+ <span class="mag" aria-hidden="true" style="--mc:#ffd447;--mr:-12deg;left:58%;top:34px;font-size:44px">é</span>
+ <span class="mag" aria-hidden="true" style="--mc:#ff8787;--mr:10deg;right:3%;top:230px;font-size:38px;animation-delay:1s">Aa</span>
+ <span class="mag" aria-hidden="true" style="--mc:#69db7c;--mr:-6deg;right:4%;bottom:38%;font-size:40px;animation-delay:2s">ç</span>
+ <span class="mag" aria-hidden="true" style="--mc:#74c0fc;--mr:14deg;right:34%;top:22px;font-size:36px;animation-delay:3s">?!</span>
+ <div class="cin3">
+  <div class="label3">
+   <div class="stamp" aria-hidden="true">Spécial<br>brevet</div>
+   <p class="lt">Français · 3e Prépa-Métiers</p>
+   <h1>Cahier de vacances<span>Lire, écrire, bien orthographier</span></h1>
+   <div class="owner"><label for="nom">Nom</label><input id="nom" type="text" maxlength="40" autocomplete="given-name" placeholder="ton prénom"></div>
+   <p class="lrow"><b>Classe</b><span>3e Prépa-Métiers</span></p>
+   <p class="lrow"><b>Matière</b><span>Français</span></p>
+   <div class="tot"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.8l2.8 5.8 6.3.9-4.6 4.4 1.1 6.3L12 17.2l-5.6 3 1.1-6.3L2.9 9.5l6.3-.9z"/></svg><span id="tot">0</span>&nbsp;étoiles gagnées</div>
+  </div>
+  <div class="side3">
+   <span class="ribbon">3e Prépa-Métiers · Lycée Jean Hanzelet</span>
+   <p class="sub">Douze chapitres à faire pendant les vacances, tout au long de l’année, pour réviser ce que tu as appris en classe : l’autobiographie, les écrits sur la guerre, la poésie, le vocabulaire, la grammaire, la conjugaison, la réécriture et quatre dictées audio. Chaque chapitre commence par une fiche « Je retiens » et ses exercices sont corrigés tout de suite.</p>
+   <p class="auth">Conçu par <b>Mme Marie Frison</b>, professeure d’enseignement professionnel, et <b>Mme Djamila Monereau</b>, professeure de français · Lycée Jean Hanzelet</p>
+  </div>
+ </div>
+ <nav class="stks" id="stk" aria-label="Chapitres"></nav>
+</header>
+
+<style>
+.desk{padding:clamp(18px,3vw,36px) max(3vw,10px) 60px}
+.sheet{max-width:1020px;margin:0 auto;background-color:var(--paper);background-image:linear-gradient(90deg,transparent 0 calc(var(--m) - 1px),var(--margin) calc(var(--m) - 1px) calc(var(--m) + 1px),transparent calc(var(--m) + 1px)),linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);background-size:100% 100%,24px 24px,24px 24px;--m:clamp(34px,6vw,70px);border-radius:6px 18px 18px 6px;box-shadow:0 1px 2px #0001,0 18px 40px -20px #0004;padding:clamp(22px,3.5vw,40px) clamp(14px,3vw,36px) clamp(30px,4vw,48px) calc(var(--m) + clamp(14px,2.4vw,28px));position:relative;min-height:60vh}
+.sheet::before{content:"";position:absolute;left:clamp(8px,1.6vw,18px);top:20px;bottom:20px;width:12px;background:radial-gradient(circle,var(--bg) 5px,transparent 6px) 0 0/12px 46px repeat-y}
+.crumbs{display:flex;gap:8px;margin-bottom:18px;overflow-x:auto;padding-bottom:4px}
+.crumbs button{flex:none}
+@media(min-width:900px){.crumbs{flex-wrap:wrap}}
+.crumbs button{border:1.5px solid var(--line);background:var(--paper);border-radius:999px;padding:6px 14px;min-height:40px;font-weight:800;font-size:14.5px}
+.crumbs button[aria-current=true]{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.pgno{position:absolute;right:20px;bottom:12px;font-family:"Comic Sans MS","Comic Relief","Comic Neue","Chalkboard SE",cursive;font-size:20px;color:var(--mut)}
+</style>
+<div class="desk"><nav class="crumbs" id="crumbs" aria-label="Pages du cahier" style="max-width:1020px;margin:0 auto 14px"></nav><main class="sheet" id="app" aria-live="polite"></main></div>
+
+<style>
+/* sommaire */
+.som h2{font-size:clamp(30px,4.4vw,44px);color:var(--red)}
+.som .hand{font-size:22px;color:var(--mut);margin:4px 0 18px}
+.toc{list-style:none;padding:0;margin:0;display:grid;gap:4px}
+.toc button{width:100%;border:0;background:none;padding:10px 6px;display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:14px;align-items:center;text-align:left;border-radius:12px;transition:background .2s}
+.toc button:hover{background:light-dark(#00000008,#ffffff0d)}
+.toc .nb{width:46px;height:46px;border-radius:12px;background:var(--c);color:#fff;display:grid;place-items:center;font-family:"Comic Sans MS","Comic Relief","Comic Neue","Chalkboard SE",cursive;font-weight:700;font-size:22px;transform:rotate(-4deg)}
+.toc b{font-family:"Comic Sans MS","Comic Relief","Comic Neue","Chalkboard SE",cursive;font-weight:600;font-size:21px;display:block;line-height:1.15}
+.toc small{color:var(--mut);font-size:14.5px;display:block}
+.toc .r{display:flex;align-items:center;gap:8px;font-weight:800;font-size:14px;white-space:nowrap}
+.toc .dots{display:none}
+.tamp{font-family:"Comic Sans MS","Comic Relief","Comic Neue","Chalkboard SE",cursive;font-weight:700;color:var(--c);border:2.5px solid var(--c);border-radius:8px;padding:0 8px;transform:rotate(-8deg);font-size:13.5px}
+.mode{margin-top:26px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:14px}
+.post{background:var(--hl);color:light-dark(#3d3300,#fff6c8);padding:16px 18px;border-radius:4px;box-shadow:0 8px 14px -10px #0006;transform:rotate(-1.2deg);font-size:15.5px}
+.post:nth-child(2){transform:rotate(1deg);background:light-dark(#d7f5ea,#18382e);color:light-dark(#0d3b2c,#d7f5ea)}
+.post:nth-child(3){transform:rotate(-.6deg);background:light-dark(#fde2ea,#3c1d28);color:light-dark(#4a1024,#fde2ea)}
+.post h3{font-family:"Comic Sans MS","Comic Relief","Comic Neue","Chalkboard SE",cursive;font-size:24px;font-weight:400;margin-bottom:4px}
+.post ul{margin:0;padding-left:18px}
+/* chapitre */
+.chh{display:grid;grid-template-columns:auto minmax(0,1fr);gap:clamp(12px,2.6vw,24px);align-items:center;margin-bottom:22px}
+.chh .tabk{width:clamp(70px,10vw,96px);aspect-ratio:1;border-radius:22px;background:var(--c);color:#fff;display:grid;place-items:center;transform:rotate(-5deg);box-shadow:0 6px 0 #0002}
+.chh .tabk svg{width:58%;height:58%}
+.chh .k{margin:0;font-weight:800;font-size:14.5px;color:var(--c)}
+.chh h2{font-size:clamp(30px,4.6vw,46px)}
+.chh p.lead{margin:8px 0 0;max-width:68ch}
+@media(max-width:600px){.chh{grid-template-columns:1fr}.chh .tabk{width:64px}}
+.prg{display:flex;gap:10px;align-items:center;margin-top:10px;font-weight:800;font-size:14px;color:var(--mut)}
+.meter{height:12px;border-radius:99px;background:var(--soft);overflow:hidden;flex:1 1 140px;max-width:260px;border:1px solid var(--line)}
+.meter i{display:block;height:100%;width:0;background:var(--c);border-radius:99px;transition:width .5s}
+.memo{position:relative;background:light-dark(#fffbe0,#2c2814);border:2px solid light-dark(#f1df7a,#5e5220);border-radius:6px 22px 6px 22px;padding:18px clamp(14px,2.6vw,24px);margin:0 0 30px}
+.memo h3{font-family:"Comic Sans MS","Comic Relief","Comic Neue","Chalkboard SE",cursive;font-weight:400;font-size:28px;color:light-dark(#8a6400,#ffd76a);display:flex;align-items:center;gap:10px;margin-bottom:8px}
+.memo h3 svg{width:28px;height:28px}
+.memo dl{margin:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:10px 22px}
+.memo dt{font-weight:800;font-size:15.5px}
+.memo dt mark{background:linear-gradient(transparent 45%,var(--hl) 45%);color:inherit;padding:0 2px}
+.memo dd{margin:2px 0 0;font-size:15.5px}
+.memo::after{content:"";position:absolute;right:26px;top:-12px;width:90px;height:24px;background:light-dark(#ffffffaa,#ffffff22);transform:rotate(4deg);border:1px solid light-dark(#0000000f,#ffffff10)}
+/* exercices */
+.ex{margin:0 0 34px;animation:rise .45s cubic-bezier(.2,.8,.2,1)}
+@keyframes rise{from{opacity:0;transform:translateY(12px)}}
+.exh{display:flex;flex-wrap:wrap;gap:6px 12px;align-items:center;margin-bottom:6px}
+.exn{background:var(--c);color:#fff;font-family:"Comic Sans MS","Comic Relief","Comic Neue","Chalkboard SE",cursive;font-weight:600;font-size:16px;padding:4px 12px;border-radius:8px 8px 8px 2px}
+.exh h3{font-size:clamp(21px,2.6vw,25px)}
+.exh .fam{font-size:13px;font-weight:800;color:var(--mut);border:1.5px solid var(--line);border-radius:999px;padding:2px 10px;background:var(--paper)}
+.exh .sc{margin-left:auto}
+.cons{font-family:"Comic Sans MS","Comic Relief","Comic Neue","Chalkboard SE",cursive;font-size:21px;line-height:1.3;margin:2px 0 12px;display:flex;gap:8px;align-items:flex-start}
+.cons svg{flex:none;width:22px;height:22px;margin-top:3px;color:var(--c)}
+.bx{background:var(--paper);border:1.5px solid var(--line);border-radius:16px;padding:clamp(12px,2.4vw,20px)}
+.st3{display:inline-flex;gap:1px;color:#f2b70c}.st3 svg{width:18px;height:18px}.st3 .off{color:var(--line)}
+.navm{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-top:12px;padding-top:20px;border-top:2px dashed var(--line)}
+</style>
+
+<style>
+.btn{border:0;border-radius:14px;padding:11px 20px;min-height:46px;font-family:"Comic Sans MS","Comic Relief","Comic Neue","Chalkboard SE",cursive;font-weight:600;font-size:16.5px;background:var(--c);color:#fff;box-shadow:0 4px 0 #0003;transition:transform .12s}
+.btn:hover{transform:translateY(-2px)}.btn:active{transform:translateY(2px);box-shadow:0 1px 0 #0003}
+.btn.ghost{background:var(--soft);color:var(--ink);box-shadow:inset 0 0 0 1.5px var(--line)}
+.btn[disabled]{opacity:.4;pointer-events:none}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-top:14px}
+.res{margin-top:14px;border-radius:14px;padding:12px 16px;background:var(--soft);display:flex;gap:14px;align-items:center;flex-wrap:wrap;animation:rise .4s;border:2px dashed var(--c)}
+.res .small{min-height:42px;padding:6px 14px;font-size:15px;margin-left:auto}
+.res .big{font-family:"Comic Sans MS","Comic Relief","Comic Neue","Chalkboard SE",cursive;font-size:34px;color:var(--c);transform:rotate(-4deg)}
+.res .st3 svg{width:28px;height:28px}
+.shake{animation:shake .4s}@keyframes shake{25%{transform:translateX(-6px)}75%{transform:translateX(6px)}}
+.good{border-color:var(--ok)!important;background:light-dark(#e5f6ec,#173326)!important}
+.bad{border-color:var(--ko)!important;background:light-dark(#fde6e4,#3a1c1b)!important}
+.exp{font-size:15px;margin-top:6px;color:var(--mut)}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,210px),1fr));gap:12px}
+.fc{border:0;background:none;padding:0;perspective:900px;min-height:160px;text-align:left}
+.fc .in{position:relative;height:100%;min-height:160px;transition:transform .6s cubic-bezier(.3,1.3,.4,1);transform-style:preserve-3d}
+.fc[aria-pressed=true] .in{transform:rotateY(180deg)}
+.fc .f,.fc .b{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;border-radius:14px;padding:14px 16px;display:flex;flex-direction:column;gap:6px}
+.fc .f{background:var(--paper);border:1.5px solid var(--line);background-image:linear-gradient(var(--c) 0 6px,transparent 6px)}
+.fc .f b{font-family:"Comic Sans MS","Comic Relief","Comic Neue","Chalkboard SE",cursive;font-weight:600;font-size:20px;line-height:1.15;margin-top:8px}
+.fc .f small{margin-top:auto;font-size:13px;color:var(--mut);font-weight:700}
+.fc .b{background:var(--c);color:#fff;transform:rotateY(180deg);font-size:15.5px;justify-content:center;overflow:auto}
+.mt{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:10px 16px}
+.mt .col{display:grid;gap:8px;align-content:start}
+.mi{border:1.5px solid var(--line);background:var(--soft);border-radius:12px;padding:10px 12px;min-height:48px;text-align:left;font-size:15.5px;transition:all .2s;display:flex;gap:8px;align-items:center}
+.mi.t{font-weight:800}
+.mi[aria-pressed=true]{border-color:var(--c);box-shadow:0 0 0 3px var(--cs)}
+.mi.done{border-color:var(--ok);background:light-dark(#e5f6ec,#173326);cursor:default;animation:pop .35s}
+.mi .n{flex:none;width:24px;height:24px;border-radius:50%;background:var(--ok);color:#fff;font-size:13px;font-weight:800;display:none;place-items:center}
+.mi.done .n{display:grid}
+@keyframes pop{50%{transform:scale(1.04)}}
+@media(max-width:620px){.mt{grid-template-columns:1fr}}
+.sr{display:grid;gap:8px}
+.si{display:grid;grid-template-columns:minmax(0,1fr);gap:8px;border:1.5px solid var(--line);border-radius:12px;padding:10px 12px;background:var(--paper)}
+.si>span{font-weight:600}
+.bins{display:flex;flex-wrap:wrap;gap:6px;justify-content:flex-start}
+.bins button{border:1.5px solid var(--line);background:var(--soft);border-radius:999px;padding:6px 12px;min-height:40px;font-size:14px;font-weight:800}
+.bins button[aria-pressed=true]{background:var(--c);border-color:var(--c);color:#fff}
+.ob{display:grid;gap:8px;min-height:60px;padding:10px;border:2px dashed var(--line);border-radius:14px;counter-reset:o}
+.ob:empty::before{content:"Clique sur les étiquettes dans le bon ordre";color:var(--mut);font-family:"Comic Sans MS","Comic Relief","Comic Neue","Chalkboard SE",cursive;font-size:19px;align-self:center}
+.op{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.oc{max-width:100%;border:1.5px solid var(--line);background:var(--soft);border-radius:12px;padding:10px 14px;min-height:46px;text-align:left;font-size:15.5px;animation:pop .3s}
+.ob .oc{background:var(--cs);border-color:var(--c);display:flex;gap:10px;align-items:center;counter-increment:o}
+.ob .oc::before{content:counter(o);flex:none;width:28px;height:28px;border-radius:50%;background:var(--c);color:#fff;display:grid;place-items:center;font-weight:800}
+.qz{display:grid;gap:12px}
+.qc{border:1.5px solid var(--line);border-radius:14px;padding:14px 16px;background:var(--paper)}
+.qc h4{font-family:"Comic Sans MS","Comic Relief","Comic Neue","Chalkboard SE",cursive;font-weight:800;font-size:17px;line-height:1.4}
+.qn{font-family:"Comic Sans MS","Comic Relief","Comic Neue","Chalkboard SE",cursive;font-size:19px;color:var(--c)}
+.opts{display:grid;gap:8px;margin-top:10px}
+.opt{border:1.5px solid var(--line);background:var(--soft);border-radius:12px;padding:10px 14px;min-height:46px;text-align:left;font-size:15.5px;display:flex;gap:10px;align-items:center}
+.opt .l{flex:none;width:26px;height:26px;border-radius:8px;background:var(--paper);display:grid;place-items:center;font-weight:800;font-size:13px}
+.opt:hover:not([disabled]){border-color:var(--c)}
+.opt[disabled]{cursor:default}
+.fbox{border:2.5px dashed var(--c);border-radius:14px;padding:10px 16px 12px;margin-bottom:12px;background:var(--paper)}
+.fbox b{display:flex;align-items:center;gap:8px;font-family:"Comic Sans MS","Comic Relief","Comic Neue","Chalkboard SE",cursive;font-weight:400;font-size:23px;color:var(--c)}
+.fbox b svg{width:22px;height:22px}
+.fbox ul{margin:4px 0 0;padding-left:20px;display:grid;gap:2px}
+.fbox li{font-weight:700;font-size:15.5px}
+.ctx{background:var(--cs);border-radius:14px;padding:12px 16px;margin-bottom:10px}
+.ctx table{border-collapse:collapse;width:100%;font-size:15px;margin-top:8px;background:var(--paper)}
+.ctx th,.ctx td{border:1px solid var(--line);padding:6px 8px;text-align:left}
+.ctx td+td,.ctx th+th{text-align:right;white-space:nowrap}
+.cq{border:1.5px solid var(--line);border-radius:14px;padding:12px 16px;margin-top:10px;background:var(--paper)}
+.cq p{margin:0 0 8px;font-weight:700}
+.cin{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.cin input{width:150px;min-height:46px;border:0;border-bottom:2px dashed var(--mut);border-radius:0;padding:6px 8px;font-family:"Comic Sans MS","Comic Relief","Comic Neue","Chalkboard SE",cursive;font-size:24px;background:transparent;text-align:right}
+.cin input:focus-visible{outline:none;border-bottom:2px solid var(--c)}
+.cin .u{font-weight:800;color:var(--mut)}
+.cin .small{min-height:44px;padding:8px 14px;font-size:15px}
+.fx{font-family:"Comic Sans MS","Comic Relief","Comic Neue","Chalkboard SE",cursive;font-size:20px;background:var(--hl);border-radius:8px;padding:6px 12px;margin-top:8px;display:inline-block}
+.an{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr))}
+.aw{border:1.5px solid var(--line);border-radius:14px;padding:12px 14px;background:var(--paper)}
+.aw p{margin:0 0 10px}
+.slots,.tiles{display:flex;flex-wrap:wrap;gap:5px}
+.slots{margin-bottom:10px;min-height:44px}
+.tl,.sl{width:38px;height:42px;border-radius:9px;display:grid;place-items:center;font-family:"Comic Sans MS","Comic Relief","Comic Neue","Chalkboard SE",cursive;font-weight:700;font-size:20px}
+.tl{border:0;background:var(--c);color:#fff;box-shadow:0 3px 0 #0003;transition:transform .15s}
+.tl:hover{transform:translateY(-2px)}
+.tl[disabled]{opacity:.15;box-shadow:none}
+.sl{border:2px dashed var(--line);background:var(--soft)}
+.sl.on{border-style:solid;border-color:var(--c);background:var(--cs);animation:pop .25s}
+.aw .row{margin-top:8px}
+@media(max-width:420px){.tl,.sl{width:31px;height:38px;font-size:17px}}
+.wsw{display:grid;grid-template-columns:minmax(0,auto) minmax(200px,1fr);gap:20px;align-items:start}
+@media(max-width:760px){.wsw{grid-template-columns:1fr}}
+.grid{display:grid;gap:3px;user-select:none;max-width:540px;width:100%}
+.cell{aspect-ratio:1;border:0;border-radius:7px;background:var(--soft);font-family:"Comic Sans MS","Comic Relief","Comic Neue","Chalkboard SE",cursive;font-weight:600;font-size:clamp(13px,2.3vw,19px);display:grid;place-items:center;padding:0;transition:background .2s,transform .2s}
+.cell.sel{background:var(--c);color:#fff;transform:scale(1.08)}
+.cell.found{background:var(--mint);color:#fff}
+.wl{list-style:none;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:8px}
+.wl li{padding:6px 12px;border-radius:999px;background:var(--soft);font-weight:800;font-size:15px}
+.wl li.f{background:var(--mint);color:#fff;text-decoration:line-through}
+/* diplôme */
+.dip{border:4px double #e0a800;border-radius:20px;padding:clamp(20px,4vw,40px);background:var(--paper);text-align:center;position:relative}
+.dip h2{font-size:clamp(32px,5vw,48px);color:var(--red)}
+.dip .nm{font-family:"Comic Sans MS","Comic Relief","Comic Neue","Chalkboard SE",cursive;font-size:clamp(36px,5.4vw,56px);margin:6px 0;line-height:1.1}
+.dip .sig{margin:22px 0 0;font-family:"Comic Sans MS","Comic Relief","Comic Neue",cursive;font-size:22px;line-height:1.2}.dip .sig span{font-size:14px;color:var(--mut)}
+.dip .men{display:inline-block;background:#f2b70c;color:#2a1d00;font-family:"Comic Sans MS","Comic Relief","Comic Neue","Chalkboard SE",cursive;font-weight:600;padding:6px 18px;border-radius:999px;font-size:18px}
+.bars{display:grid;gap:10px;text-align:left;max-width:640px;margin:22px auto 0}
+.bar{display:grid;grid-template-columns:minmax(110px,230px) minmax(0,1fr) 52px;gap:10px;align-items:center;font-size:15px;font-weight:700}
+.bar .t{height:14px;border-radius:99px;background:var(--soft);overflow:hidden;border:1px solid var(--line)}
+.bar .t i{display:block;height:100%;width:0;border-radius:99px;transition:width 1s cubic-bezier(.2,.8,.2,1)}
+.bar span:last-child{text-align:right;font-variant-numeric:tabular-nums}
+.stamps{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin-top:22px}
+.sp{width:92px;height:92px;border-radius:50%;display:grid;place-items:center;text-align:center;font-family:"Comic Sans MS","Comic Relief","Comic Neue","Chalkboard SE",cursive;font-weight:600;font-size:12px;line-height:1.1;padding:10px;border:3px dashed var(--line);color:var(--mut)}
+.sp.on{border:3px solid var(--c);color:var(--c);transform:rotate(-8deg);animation:thump .5s cubic-bezier(.2,1.8,.4,1) both}
+@keyframes thump{from{transform:scale(1.8) rotate(-30deg);opacity:0}}
+.toast{position:fixed;left:50%;bottom:20px;transform:translate(-50%,140px);background:var(--ink);color:var(--paper);padding:12px 18px;border-radius:14px;font-weight:800;z-index:60;transition:transform .35s cubic-bezier(.3,1.4,.5,1);max-width:calc(100% - 32px);display:flex;gap:10px;align-items:center}
+.toast:not(.show){visibility:hidden;transition:transform .35s,visibility 0s .35s}
+.toast.show{transform:translate(-50%,0)}
+#fx{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:70}
+footer{padding:0 max(4vw,16px) 30px;color:var(--mut);font-size:14px;text-align:center}
+</style>
+<style>
+.corbox{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;border:2.5px solid var(--c);background:var(--cs);border-radius:16px;padding:14px 18px;margin:6px 0 10px}
+.corbox b{font-size:20px}.corbox span{flex:1 1 240px}
+.corbox.lock{border-style:dashed;background:var(--soft)}
+.cl{margin:0;padding-left:22px;display:grid;gap:6px;font-size:15.5px}
+.cl .fx{display:block;width:max-content;max-width:100%}
+.errs{border:2px solid var(--ko);background:light-dark(#fde6e4,#3a1c1b);border-radius:12px;padding:10px 16px;margin-bottom:10px}
+.errs ul{margin:4px 0 0;padding-left:20px;font-size:15px}
+.remise{margin-top:26px;border:3px dashed var(--red);border-radius:20px;padding:clamp(16px,3vw,28px);background:var(--paper)}
+.remise h2{color:var(--red);font-size:clamp(26px,3.6vw,34px)}
+.how2{padding-left:22px;margin:10px 0}
+.fields{display:flex;flex-wrap:wrap;gap:12px;margin-top:8px}
+.fields label{display:grid;gap:4px;font-weight:800;font-size:15px;flex:1 1 220px}
+.fields input,#ptx{min-height:46px;border:1.5px solid var(--line);border-radius:12px;padding:8px 12px;font-size:17px;background:var(--soft);width:100%}
+.mh{font-size:22px;margin:18px 0 6px;color:var(--mut)}
+.crumbs .pf{margin-left:auto;border-style:dashed}
+.pfh h2{font-size:clamp(30px,4.4vw,42px);color:var(--red)}
+.mtabs{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.mtabs button{border:1.5px solid var(--line);background:var(--paper);border-radius:999px;padding:8px 16px;min-height:44px;font-weight:800}
+.mtabs button[aria-pressed=true]{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.pbox{border:1.5px solid var(--line);border-radius:16px;background:var(--paper);padding:clamp(14px,2.6vw,22px);margin-top:18px}
+.pbox h3{font-size:22px;margin-bottom:8px}.pbox h4{margin:14px 0 6px;font-size:18px}
+.pt{border-collapse:collapse;width:100%;font-size:14.5px}
+.pt th,.pt td{border:1px solid var(--line);padding:6px 8px;text-align:left;vertical-align:top}
+.pt th{background:var(--soft);font-size:13.5px}
+.pt td.hc,.hc{background:color-mix(in srgb,var(--h) 32%,var(--paper));text-align:center;font-weight:800;white-space:nowrap}
+.pill{display:inline-block;border-radius:999px;padding:1px 10px}
+.pt .avg td{border-top:2.5px solid var(--ink)}
+.lg{display:inline-block;padding:0 8px;border-radius:6px;background:color-mix(in srgb,var(--h) 32%,var(--paper));font-weight:700}
+.warn{color:var(--ko);font-size:13px;font-weight:800}
+.worst{padding-left:22px;display:grid;gap:10px;margin:0}
+.worst ul{margin:4px 0 0;padding-left:18px;font-size:14.5px}
+.dl2{margin:0;padding-left:16px}
+.up{cursor:pointer}
+</style>
+<style>
+
+.figbox{background:var(--paper);border:1.5px solid var(--line);border-radius:14px;padding:10px;margin-bottom:12px;overflow-x:auto}
+.gfig{display:block;width:100%;max-width:560px;height:auto;margin:0 auto;font-family:"Comic Sans MS","Comic Relief","Comic Neue",cursive}
+.gl{stroke:var(--grid);stroke-width:1}.ga{stroke:var(--ink);stroke-width:1.6}.gt{font-size:12.5px;fill:var(--mut)}.gb{font-weight:700;fill:var(--ink)}
+.gc{fill:none;stroke:#e5402a;stroke-width:3}.gpt{fill:#e5402a;stroke:var(--paper);stroke-width:1.5}.gG{stroke:#e5402a;stroke-width:3.5;fill:none}.cons span{white-space:pre-line}.gc2{fill:none;stroke:#2b6cb0;stroke-width:3}.gcl{fill:#e5402a}.gcl2{fill:#2b6cb0}
+.mh{display:flex;align-items:center;gap:10px;color:var(--mc,var(--ink))!important;border-bottom:3px solid var(--mc,var(--line));padding-bottom:6px;scroll-margin-top:10px}
+.mh span{width:34px;height:34px;border-radius:10px;background:var(--mc);color:#fff;display:grid;place-items:center}.mh span svg{width:20px;height:20px}
+.mh small{font-size:15px;color:var(--mut);font-weight:700}
+.bh{margin:6px 0 2px;font-size:17px;color:var(--mut)}
+@media(max-width:520px){.gfig .gt{font-size:19px}.gfig .gcl,.gfig .gcl2{font-size:17px}.gfig .gb{font-size:15px}}
+.crumbs .cm{border-color:var(--mc);color:var(--mc)}.crumbs .cm[aria-current=true]{background:var(--mc);color:#fff;border-color:var(--mc)}
+</style>
+<style>
+.trl{margin:0;padding-left:1.6em;display:grid;gap:12px}.trl li{line-height:2.1}
+.tb{font:inherit;font-size:17px;border:0;border-bottom:2.5px solid var(--ink);background:light-dark(#fff8d6,#33301c);border-radius:6px 6px 0 0;padding:2px 6px;min-height:36px;margin:0 3px;color:var(--ink);max-width:100%}
+select.tb{padding-right:4px;cursor:pointer}
+.tb.good{border-color:var(--mint);background:light-dark(#dff7ec,#173a2d)}.tb.bad{border-color:#e03131;background:light-dark(#ffe3e3,#3e1c1c);text-decoration:line-through}
+.fixw{display:inline-block;margin:0 4px;padding:0 6px;border-radius:6px;background:var(--mint);color:#fff;font-weight:800}
+.hint{color:var(--mut);font-size:14.5px}
+.rw{border:1.5px solid var(--line);border-radius:14px;padding:12px 14px;margin-bottom:12px;background:var(--paper)}
+.rw.good{border-color:var(--mint)}.rw.bad{border-color:#f08c8c}
+.rwc{margin:0 0 4px;font-weight:800}.rws{margin:0 0 8px;padding:8px 12px;border-left:4px solid var(--line);background:var(--soft);border-radius:0 10px 10px 0}
+.rw textarea,.dta{width:100%;font:inherit;font-size:18px;line-height:1.7;border:1.5px solid var(--line);border-radius:10px;padding:8px 12px;background:var(--paper);color:var(--ink);resize:vertical;background-image:linear-gradient(transparent calc(1.7em - 1px),var(--grid) calc(1.7em - 1px));background-size:100% 1.7em;background-attachment:local}
+.dplay{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:12px;padding:12px;border-radius:14px;background:var(--soft)}
+.dplay .btn svg{width:20px;height:20px;vertical-align:-4px}
+.dstep{display:flex;gap:6px;align-items:center}.dslow{display:flex;gap:6px;align-items:center;font-weight:700;font-size:15px}.dslow input{width:20px;height:20px}
+.dnov{flex-basis:100%;margin:0}
+.dcor{line-height:2;margin:8px 0}.dw{display:inline-block}.dw.ko{background:light-dark(#ffd6e0,#4a1f2a);border-radius:6px;padding:0 4px;font-weight:800;color:light-dark(#a61e4d,#ffc9d6)}
+.dw small{display:block;font-size:12px;line-height:1.1;font-weight:600;color:var(--mut);text-decoration:line-through}
+.dtext{padding:12px 16px;background:var(--soft);border-radius:12px;line-height:1.8}
+.sigs{display:flex;flex-wrap:wrap;justify-content:center;gap:8px 40px}.sigs .sig{margin-top:22px}
+.more{margin:0 0 18px}.more a{display:inline-flex;gap:8px;align-items:center;font-weight:800;color:var(--ink);background:light-dark(#fff3bf,#3a3417);padding:8px 14px;border-radius:999px;text-decoration:none;border:1.5px solid #f2b70c}.more a svg{width:20px;height:20px}
+</style>
+<footer>Cahier de vacances · 3e Prépa-Métiers · Français · Conçu par Mme Marie Frison et Mme Djamila Monereau, Lycée Jean Hanzelet · Les dictées et les exemples ont été écrits pour ce cahier. Tes réponses restent sur cet appareil.</footer>
+<canvas id="fx" aria-hidden="true"></canvas>
+<div class="toast" id="toast" role="status"></div>
+
+<script>
+{
+const IC={
+ star:'<svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.8l2.8 5.8 6.3.9-4.6 4.4 1.1 6.3L12 17.2l-5.6 3 1.1-6.3L2.9 9.5l6.3-.9z"/></svg>',
+ bottle:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M10 2h4v4l2 3v12a1 1 0 01-1 1H9a1 1 0 01-1-1V9l2-3z"/><path d="M8 12h8M8 17h8"/></svg>',
+ pop:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M5 9h14l-2 12H7z"/><path d="M9 9l1 12M15 9l-1 12"/><circle cx="8" cy="6" r="2.4"/><circle cx="12" cy="4.6" r="2.4"/><circle cx="16" cy="6" r="2.4"/></svg>',
+ lock:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><rect x="4" y="10" width="16" height="11" rx="2.5"/><path d="M8 10V7a4 4 0 018 0v3"/><circle cx="12" cy="15.5" r="1.6" fill="currentColor"/></svg>',
+ film:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><rect x="3" y="9" width="18" height="12" rx="2"/><path d="M3 9l16-5 1 3.5L4 12.5zM8 7l2.5 3.5M13 5.5l2.5 3.5"/></svg>',
+ shop:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M3 9l1.5-5h15L21 9M3 9h18v11H3zM7 20v-6h10v6"/><path d="M12 9v5"/></svg>',
+ mic:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="2" width="6" height="12" rx="3"/><path d="M5 11a7 7 0 0014 0M12 18v4M8 22h8"/></svg>',
+ flag:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M5 21V3M5 4h12l-2.5 4L17 12H5"/></svg>',
+ calc:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="5" y="2" width="14" height="20" rx="2"/><path d="M8 6h8M8 11h.01M12 11h.01M16 11h.01M8 15h.01M12 15h.01M16 15v3M8 18h.01M12 18h.01"/></svg>',
+ quill:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 4C11 4 6 10 5 20c3-6 7-8 11-9l-3-1c3 0 5-1 7-6z"/><path d="M5 20l6-6"/></svg>',
+ music:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M9 18V5l11-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="17" cy="16" r="3"/></svg>',
+ book:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M4 5a2 2 0 012-2h13v16H6a2 2 0 00-2 2zM4 19V5"/><path d="M8 7h7M8 11h5"/></svg>',
+ spark:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M12 2l2.2 6.8L21 11l-6.8 2.2L12 20l-2.2-6.8L3 11l6.8-2.2z"/></svg>',
+ factory:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M3 21V10l6 4v-4l6 4V4h5v17z"/><path d="M7 17h2M12 17h2"/></svg>',
+ store:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M4 9l1-5h14l1 5M4 9h16v12H4zM4 9a2.7 2.7 0 005.3 0 2.7 2.7 0 005.4 0 2.7 2.7 0 005.3 0"/><path d="M10 21v-5h4v5"/></svg>',
+ fist:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M7 11V7a1.5 1.5 0 013 0v3M10 10V6a1.5 1.5 0 013 0v4M13 10V7a1.5 1.5 0 013 0v4M16 11V9a1.5 1.5 0 013 0v4a7 7 0 01-7 7h-1a6 6 0 01-6-6v-2a1.5 1.5 0 013 0"/></svg>',
+ globe:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.3 3 14.7 0 18M12 3c-3 3.3-3 14.7 0 18"/></svg>',
+ chart:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 3v17h17"/><path d="M6 17c3-10 7-10 12-4"/></svg>',
+ line:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 3v17h17"/><path d="M6 17L19 6"/><circle cx="9" cy="14.5" r="1.3" fill="currentColor"/><circle cx="15" cy="9.4" r="1.3" fill="currentColor"/></svg>',
+ bars:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M4 20h17"/><rect x="5" y="11" width="3" height="9"/><rect x="10.5" y="6" width="3" height="14"/><rect x="16" y="13" width="3" height="7"/></svg>',
+ dice:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="3"/><circle cx="9" cy="9" r="1.2" fill="currentColor"/><circle cx="15" cy="15" r="1.2" fill="currentColor"/><circle cx="15" cy="9" r="1.2" fill="currentColor"/><circle cx="9" cy="15" r="1.2" fill="currentColor"/><circle cx="12" cy="12" r="1.2" fill="currentColor"/></svg>',
+ mirror:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><ellipse cx="12" cy="9" rx="6" ry="7"/><path d="M12 16v5M8 21h8M9.5 6.5l2-2"/></svg>',
+ letter:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>',
+ blocks:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><rect x="3" y="13" width="8" height="8" rx="1"/><rect x="13" y="13" width="8" height="8" rx="1"/><rect x="8" y="3" width="8" height="8" rx="1"/></svg>',
+ tag:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M3 12V4h8l10 10-8 8z"/><circle cx="7.5" cy="8" r="1.5"/></svg>',
+ clock:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>',
+ check:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h9M4 12h7M4 17h5"/><path d="M13 16l3 3 5-6"/></svg>',
+ swap:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h13l-3-3M20 16H7l3 3"/></svg>',
+ ear:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 14v-2a9 9 0 0118 0v2"/><rect x="2" y="14" width="5" height="7" rx="2"/><rect x="17" y="14" width="5" height="7" rx="2"/></svg>',
+ trophy:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M7 4h10v5a5 5 0 01-10 0zM7 6H4a3 3 0 003 4M17 6h3a3 3 0 01-3 4M12 14v4M8 21h8M9 18h6"/></svg>',
+ pencil:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M4 20l4-1L19 8l-3-3L5 16z"/><path d="M14 7l3 3"/></svg>',
+ bulb:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6M10 21h4M12 3a6 6 0 00-3.5 10.9c.6.5 1 1.2 1 2V17h5v-1.1c0-.8.4-1.5 1-2A6 6 0 0012 3z"/></svg>'
+};
+const stars=n=>`<span class="st3" aria-label="${n} étoile${n>1?'s':''} sur 3">${[1,2,3].map(i=>`<span class="${n>=i?'':'off'}">${IC.star}</span>`).join('')}</span>`;
+const FAM={lire:'Lire et interpréter',voc:'Vocabulaire',gram:'Grammaire et conjugaison',orth:'Orthographe et dictée',ecr:'Écrire, réécrire, argumenter'};
+const FAMC={lire:'#c2185b',voc:'#9c36b5',gram:'#1971c2',orth:'#2f9e44',ecr:'#e8590c'};
+const TYP={flash:'Vocabulaire',match:'Associations',sort:'Classement',order:'Remise en ordre',quiz:'QCM',anag:'Mots mélangés',ws:'Mots mêlés',trou:'Texte à trous',rew:'Réécriture',dict:'Dictée'};
+const FIGS={};
+const ESC=[
+{id:'se-raconter',name:'Se raconter, se représenter',icon:'mirror',c:'#0c8599',cs:'light-dark(#dbf3f7,#12303a)',k:'Thème 1 · L’autobiographie',
+ ctx:'Journal intime, Mémoires, souvenirs d’enfance, autoportraits : quand un auteur se raconte, il parle de sa vraie vie. Révise les notions vues en classe avec le Journal d’Anne Frank, Un sac de billes, Maus ou Le Livre de ma mère.',
+ comp:['Auteur, narrateur, personnage','Pacte autobiographique','Les formes de l’autobiographie','Récit réel et récit fictif','Point de vue (focalisation)','Vocabulaire des sentiments'],
+ memo:[['L’autobiographie','Le récit qu’une personne fait de sa propre vie. Auteur = narrateur = personnage principal : c’est la même personne, et elle a vraiment existé.'],
+  ['Le pacte autobiographique','L’auteur promet au lecteur de dire la vérité sur sa vie. Il le dit souvent au début du livre, dans un prologue ou un avant-propos.'],
+  ['Les formes','Journal intime (écrit au jour le jour, daté) · Mémoires (sa vie mêlée aux grands événements de l’Histoire) · souvenirs d’enfance · autoportrait (en peinture ou avec des mots) · BD autobiographique.'],
+  ['Le point de vue','Interne : on voit par les yeux d’un personnage, on connaît ses pensées. Externe : on voit de l’extérieur, comme une caméra. Omniscient : le narrateur sait tout de tous les personnages.'],
+  ['Les temps du récit','Passé simple : les actions de premier plan. Imparfait : l’arrière-plan, les descriptions, les habitudes. Présent : le moment où l’auteur écrit. Un récit rétrospectif regarde le passé depuis aujourd’hui.'],
+  ['Exprimer ses sentiments','Joie, fierté, tendresse, nostalgie, honte, colère, angoisse, chagrin… et des verbes pour les dire : j’ai ressenti, j’ai éprouvé, cela m’a ému.']],
+ acts:[
+ {t:'flash',n:'Cartes mémo',f:'lire',cons:'Retourne toutes les cartes.',cards:[
+  ['Auteur','La personne réelle qui a écrit le livre.'],['Narrateur','Celui qui raconte l’histoire.'],['Autobiographie','Auteur = narrateur = personnage principal.'],['Pacte autobiographique','La promesse de dire la vérité sur sa vie.'],
+  ['Journal intime','Un récit écrit au jour le jour, avec des dates.'],['Mémoires','Des souvenirs liés aux grands événements de l’Histoire.'],['Récit rétrospectif','Raconter son passé en le regardant depuis aujourd’hui.'],['Autoportrait','Se représenter soi-même, en peinture ou en mots.']]},
+ {t:'match',n:'Les œuvres étudiées',f:'lire',cons:'Associe chaque œuvre à sa description.',pairs:[
+  ['Journal, Anne Frank','Un journal intime adressé à une amie imaginaire, Kitty'],['Mémoires de guerre, Charles de Gaulle','Sa vie mêlée à l’Histoire, comme la Libération de Paris'],['Un sac de billes, Joseph Joffo','Un récit d’enfance pendant la guerre, qui commence par un pacte avec le lecteur'],
+  ['Maus, Art Spiegelman','Une BD où le père de l’auteur raconte sa survie à Auschwitz'],['Le Livre de ma mère, Albert Cohen','Un souvenir d’enfance plein de tendresse pour sa mère'],['Rembrandt, Van Gogh, Picasso','Des autoportraits en peinture']]},
+ {t:'sort',n:'Récit réel ou récit fictif ?',f:'lire',cons:'Ce récit raconte-t-il la vraie vie de son auteur ou une histoire inventée ?',bins:['Autobiographique (réel)','Fictif (inventé)'],items:[
+  ['Un journal intime daté, écrit par une adolescente',0],['Un roman où un dragon raconte sa vie',1],['Les Mémoires d’un ancien président',0],['Un conte de fées',1],['Le récit de ton premier jour de stage',0],['Une histoire de science-fiction sur Mars en l’an 3000',1]],
+  e:'Dans un récit autobiographique, l’auteur, le narrateur et le personnage sont la même personne réelle.'},
+ {t:'quiz',n:'Qui voit la scène ?',f:'lire',cons:'Lis chaque phrase (écrite pour ce cahier) et trouve le point de vue.',qs:[
+  {q:'« Je sentais mon cœur battre : allait-elle m’appeler au tableau ? »',o:['Point de vue interne','Point de vue externe','Point de vue omniscient'],a:0,e:'On est dans la tête du narrateur : on connaît ses émotions.'},
+  {q:'« Un homme entra, posa son chapeau et s’assit sans un mot. »',o:['Point de vue interne','Point de vue externe','Point de vue omniscient'],a:1,e:'On voit seulement les gestes, comme avec une caméra.'},
+  {q:'« Paul pensait à son père, tandis que sa sœur, inquiète, rêvait de partir. »',o:['Point de vue interne','Point de vue externe','Point de vue omniscient'],a:2,e:'Le narrateur connaît les pensées de plusieurs personnages.'},
+  {q:'Dans une autobiographie, le point de vue est le plus souvent…',o:['interne','externe'],a:0,e:'L’auteur raconte ce qu’il a vécu et ressenti.'},
+  {q:'« Aujourd’hui encore, je revois la cuisine où ma mère m’attendait. » Ce récit est…',o:['rétrospectif','au futur'],a:0,e:'L’adulte d’aujourd’hui regarde l’enfant qu’il était.'}]},
+ {t:'sort',n:'Le vocabulaire des sentiments',f:'voc',cons:'Range chaque mot dans la bonne famille de sentiments.',bins:['Joie','Tristesse','Peur'],items:[
+  ['l’allégresse',0],['l’enthousiasme',0],['le ravissement',0],['la mélancolie',1],['le chagrin',1],['le désespoir',1],['l’angoisse',2],['l’effroi',2],['l’épouvante',2]],
+  e:'Enrichir son vocabulaire permet de décrire précisément ses émotions dans un récit personnel.'}
+ ]},
+{id:'denoncer',name:'Dénoncer la guerre',icon:'letter',c:'#5f3dc4',cs:'light-dark(#ebe5fc,#251b45)',k:'Thème 2 · Dénoncer les travers de la société',
+ ctx:'Lettres de Poilus, Le Feu d’Henri Barbusse, la BD de Tardi, les vers d’Aragon : des écrivains et des soldats ont témoigné pour dénoncer l’horreur de la guerre de 1914-1918. Révise les notions et entraîne-toi à argumenter.',
+ comp:['Le contexte de 1914-1918','Les lettres de Poilus','Témoigner pour dénoncer','L’ironie','Convaincre et persuader','Argumenter avec des connecteurs'],
+ memo:[['Le contexte','1914-1918 : la Première Guerre mondiale. Les soldats français, les « Poilus », vivent dans les tranchées : boue, froid, rats, obus, gaz.'],
+  ['Les lettres de Poilus','Écrites à la famille, elles montrent l’espoir du départ, puis l’horreur des combats. Le courrier est surveillé par la censure, et certains soldats cachent la vérité à leurs proches.'],
+  ['Témoigner pour dénoncer','Henri Barbusse, Le Feu (1916, prix Goncourt) : un des premiers livres à montrer l’enfer des tranchées. Jacques Tardi, C’était la guerre des tranchées (BD). Louis Aragon, Le Roman inachevé (une autobiographie en vers).'],
+  ['L’ironie','Dire le contraire de ce que l’on pense pour critiquer. « Quelle belle promenade ! » pour parler d’une marche sous les obus.'],
+  ['Convaincre ou persuader','Convaincre : s’adresser à la raison, avec des arguments et des exemples. Persuader : toucher les émotions du lecteur (pitié, colère, peur).'],
+  ['Argumenter','Une thèse (l’idée défendue), des arguments (les raisons), des exemples (les preuves), reliés par des connecteurs logiques : d’abord, de plus, en effet, car, donc, mais, cependant, enfin.']],
+ acts:[
+ {t:'flash',n:'Cartes mémo',f:'lire',cons:'Retourne toutes les cartes.',cards:[
+  ['Poilu','Le surnom des soldats français de 1914-1918.'],['Tranchée','Un long fossé creusé pour se protéger des tirs.'],['Censure','Le contrôle des lettres et des journaux par l’armée.'],['Fusillé pour l’exemple','Un soldat condamné et exécuté pour servir d’exemple aux autres.'],
+  ['Témoignage','Le récit de ce qu’on a vu ou vécu.'],['Dénoncer','Montrer ce qui est injuste pour le faire connaître.'],['Ironie','Dire le contraire de ce que l’on pense pour critiquer.'],['Registre pathétique','Un texte qui cherche à émouvoir, à faire pitié.']]},
+ {t:'match',n:'Les œuvres étudiées',f:'lire',cons:'Associe chaque œuvre à sa description.',pairs:[
+  ['Lettres de Poilus','Des témoignages écrits par les soldats à leurs proches'],['Le Feu, Henri Barbusse','Un roman publié en 1916 qui révèle l’enfer des tranchées'],['C’était la guerre des tranchées, Jacques Tardi','Une BD qui montre la réalité de la guerre par l’image'],['Le Roman inachevé, Louis Aragon','Une autobiographie en vers qui s’adresse aux soldats partant au front']]},
+ {t:'quiz',n:'Repérer l’ironie et les intentions',f:'lire',qs:[
+  {q:'« Ah ! Quel confort, ces tranchées : de l’eau jusqu’aux genoux et des rats pour compagnie ! » Cette phrase est…',o:['ironique : elle critique les conditions de vie','un vrai compliment'],a:0,e:'On dit « confort » pour faire comprendre exactement le contraire.'},
+  {q:'« Il pleut sur la tranchée depuis trois jours. » Cette phrase est…',o:['un simple constat','ironique'],a:0,e:'Aucun décalage entre ce qui est dit et ce qui est pensé.'},
+  {q:'Pourquoi un soldat écrit-il une lettre rassurante à sa mère et une lettre plus dure à son père ?',o:['Pour protéger sa mère de l’inquiétude','Parce qu’il a oublié ce qu’il avait écrit'],a:0,e:'Il adapte son message à son destinataire.'},
+  {q:'Une photographie de soldat portant un masque à gaz peut servir à…',o:['dénoncer l’horreur de la guerre','faire la publicité d’un produit'],a:0,e:'Il faut toujours se demander pourquoi une image a été prise et montrée.'},
+  {q:'Un texte qui décrit la souffrance d’un blessé pour émouvoir le lecteur cherche à…',o:['persuader','convaincre'],a:0,e:'Persuader, c’est toucher les émotions.'}]},
+ {t:'sort',n:'Convaincre ou persuader ?',f:'ecr',cons:'Ce procédé s’adresse-t-il plutôt à la raison ou aux émotions ?',bins:['Convaincre (la raison)','Persuader (les émotions)'],items:[
+  ['Des chiffres précis sur le nombre de morts',0],['L’image d’un enfant qui attend un père qui ne reviendra pas',1],['Un argument logique suivi d’un exemple',0],['Une exclamation indignée : « Quelle horreur ! »',1],['Un témoignage historique daté',0],['Des mots qui font peur : boucherie, enfer, massacre',1]],
+  e:'Un bon texte argumentatif mélange souvent les deux.'},
+ {t:'sort',n:'Les connecteurs logiques',f:'ecr',cons:'À quoi sert chaque connecteur ?',bins:['Ajouter','Opposer','Cause','Conséquence'],items:[
+  ['de plus',0],['ensuite',0],['mais',1],['cependant',1],['car',2],['parce que',2],['donc',3],['c’est pourquoi',3]],
+  e:'Les connecteurs montrent le lien entre tes idées.'},
+ {t:'order',n:'Construire un paragraphe argumentatif',f:'ecr',cons:'Remets le paragraphe dans l’ordre : thèse, argument, exemple, deuxième argument, conclusion.',items:[
+  'La guerre est une absurdité.','D’abord, elle tue des millions d’hommes.','En effet, près de 10 millions de soldats sont morts entre 1914 et 1918.','De plus, ceux qui survivent restent marqués à vie, comme les « gueules cassées ».','C’est pourquoi il faut tout faire pour préserver la paix.']}
+ ]},
+{id:'fr-figures',name:'Les figures de style',icon:'quill',c:'#c2185b',cs:'light-dark(#fbe1ea,#3a1726)',k:'Lire la poésie · Les images',
+ ctx:'Les poètes transforment la réalité avec des images. Ces images s’appellent des figures de style. Savoir les reconnaître t’aide à interpréter un poème… et à en écrire un.',
+ comp:['Comparaison','Métaphore','Personnification','Hyperbole','Anaphore','Effet produit','Interpréter une image'],
+ memo:[['La comparaison','Rapproche deux éléments avec un outil de comparaison : comme, tel, pareil à, ressembler à. « La lune brille comme une pièce d’or. »'],
+  ['La métaphore','Rapproche deux éléments SANS outil de comparaison. « La lune est une pièce d’or. »'],
+  ['La personnification','Donne des actions ou des sentiments humains à une chose ou à un animal. « Le vent pleure sous la porte. »'],
+  ['L’hyperbole','Exagère pour frapper le lecteur. « J’ai un million de choses à faire. »'],
+  ['L’anaphore','Répète un même mot en début de vers ou de phrase pour insister.'],
+  ['Analyser une image','1. Je repère la figure. 2. Je la nomme. 3. J’explique l’effet produit sur le lecteur.']],
+ acts:[
+ {t:'flash',n:'Cartes mémo',f:'lire',cons:'Retourne toutes les cartes.',cards:[
+  ['Comparaison','Rapprochement avec un outil : comme, tel, pareil à…'],['Métaphore','Rapprochement sans outil de comparaison.'],['Personnification','Une chose agit ou ressent comme un être humain.'],
+  ['Hyperbole','Une exagération.'],['Anaphore','La répétition d’un mot en début de vers ou de phrase.'],['Comparé','Ce dont on parle (la lune).'],['Comparant','Ce à quoi on le compare (une pièce d’or).'],['Image poétique','Une façon nouvelle de voir le réel grâce aux mots.']]},
+ {t:'sort',n:'Quelle figure de style ?',f:'lire',cons:'Lis chaque phrase et nomme la figure.',bins:['Comparaison','Métaphore','Personnification','Hyperbole'],items:[
+  ['La vitrine brille comme un sapin de Noël.',0],['La vitrine est un sapin de lumière.',1],['Les guirlandes dansent dans la nuit.',2],['J’ai attendu mille ans à la caisse !',3],
+  ['Ses yeux sont deux étoiles.',1],['La ville s’endort doucement.',2],['Il est rapide tel un éclair.',0],['Je meurs de faim.',3]],
+  e:'Un outil (comme, tel) = comparaison. Pas d’outil = métaphore. Une chose qui agit comme un humain = personnification. Une exagération = hyperbole.'},
+ {t:'quiz',n:'Comparé, comparant, outil',f:'lire',qs:[
+  {q:'« La neige est un drap blanc. » Quel est le comparé ?',o:['La neige','Un drap blanc','Est'],a:0,e:'Le comparé, c’est ce dont on parle.'},
+  {q:'« Son rire sonne comme une cloche. » Quel est l’outil de comparaison ?',o:['Son rire','Comme','Une cloche'],a:1,e:'Comme, tel, pareil à, semblable à… sont des outils de comparaison.'},
+  {q:'« Le soleil sourit aux passants. » Quelle est la figure ?',o:['Une métaphore','Une personnification','Une comparaison'],a:1,e:'Le soleil fait une action humaine : sourire.'},
+  {q:'Quel est l’effet de l’hyperbole « J’ai un million de devoirs » ?',o:['Insister sur la quantité, de façon exagérée','Donner un chiffre exact'],a:0,e:'L’hyperbole amplifie pour frapper le lecteur.'},
+  {q:'« Paris, ville de lumière, / Paris, ville de rêve » : quelle figure se répète ?',o:['Une anaphore','Une hyperbole'],a:0,e:'Le mot « Paris » est répété en début de vers.'}]},
+ {t:'match',n:'La figure et son exemple',f:'lire',cons:'Associe chaque figure à son exemple.',pairs:[
+  ['Comparaison','« Le magasin est calme comme un lac. »'],['Métaphore','« Ce magasin est une ruche. »'],['Personnification','« Les étagères soupirent sous le poids des cadeaux. »'],['Hyperbole','« Il y avait des milliards de clients ! »'],['Anaphore','« J’aime les rires, j’aime les lumières, j’aime Noël. »']]},
+ {t:'ws',n:'Mots mêlés',f:'lire',size:14,cons:'Trouve les 8 mots. Touche la première lettre, puis la dernière.',words:['COMPARAISON','METAPHORE','HYPERBOLE','ANAPHORE','IMAGE','COMPARE','COMPARANT','OUTIL']},
+ {t:'quiz',n:'Interpréter les images',f:'lire',cons:'Repérer une figure ne suffit pas : il faut dire ce qu’elle apporte au texte.',qs:[
+  {q:'« La ville est une ruche qui bourdonne dès l’aube. » Que suggère cette métaphore ?',o:['L’agitation et le travail incessant des habitants','Le calme du matin','La présence de vraies abeilles'],a:0,e:'La ruche évoque une foule active qui travaille sans arrêt.'},
+  {q:'« Les vitrines, comme des yeux allumés, regardent passer la foule. » Quelles figures repères-tu ?',o:['Une comparaison et une personnification','Une hyperbole et une anaphore'],a:0,e:'« Comme » introduit la comparaison ; « regardent » donne une action humaine aux vitrines.'},
+  {q:'Quel est l’effet de cette phrase sur les vitrines ?',o:['La rue semble vivante, comme si elle observait les passants','Elle donne le prix des articles'],a:0,e:'La personnification rend le décor vivant, un peu mystérieux.'},
+  {q:'« Noël, c’est la lumière ; Noël, c’est la chaleur ; Noël, c’est l’attente. » Quel est l’effet de l’anaphore ?',o:['Elle crée un rythme et insiste sur ce que représente Noël','Elle rend le texte plus court'],a:0,e:'La répétition martèle l’idée, comme un refrain.'},
+  {q:'Quelle phrase est une bonne analyse ?',o:['La métaphore « la ville est une ruche » montre l’agitation permanente des habitants.','Il y a une figure de style dans la phrase.','J’aime bien cette phrase.'],a:0,e:'Une bonne analyse cite, nomme la figure et explique son effet.'}]}
+ ]},
+{id:'fr-poeme',name:'Vers, rimes et sonorités',icon:'music',c:'#d6336c',cs:'light-dark(#fde2ea,#3c1d28)',k:'Lire la poésie · La musique des mots',
+ ctx:'Un poème se lit, mais il s’écoute aussi : les vers, les rimes et les sons créent une musique qui donne du sens aux mots.',
+ comp:['Vers et strophe','Types de vers','Rimes plates, croisées, embrassées','Allitération et assonance','Vers libre et poème en prose'],
+ memo:[['Le vers et la strophe','Un vers = une ligne du poème. Une strophe = un groupe de vers : distique (2), tercet (3), quatrain (4).'],
+  ['Compter les syllabes','Alexandrin = 12 syllabes · décasyllabe = 10 · octosyllabe = 8.'],
+  ['Les rimes','Plates AABB · croisées ABAB · embrassées ABBA.'],
+  ['L’allitération','La répétition d’un même son consonne : « Le vent violent vole vers la ville. »'],
+  ['L’assonance','La répétition d’un même son voyelle : « Il rit, il crie, il vit. »'],
+  ['Les formes libres','Vers libres : sans rimes ni nombre fixe de syllabes. Poème en prose : sans retour à la ligne. Calligramme : le texte dessine une forme.']],
+ acts:[
+ {t:'flash',n:'Cartes mémo',f:'lire',cons:'Retourne toutes les cartes.',cards:[
+  ['Vers','Une ligne d’un poème.'],['Strophe','Un groupe de vers séparé par un blanc.'],['Quatrain','Une strophe de 4 vers.'],['Alexandrin','Un vers de 12 syllabes.'],
+  ['Rimes croisées','ABAB'],['Rimes embrassées','ABBA'],['Allitération','Répétition d’un son consonne.'],['Assonance','Répétition d’un son voyelle.'],['Calligramme','Un poème dont les mots dessinent une forme.']]},
+ {t:'quiz',n:'Quelle disposition des rimes ?',f:'lire',cons:'Regarde les mots à la fin des vers.',qs:[
+  {q:'Fins de vers : lumière / prière / chemin / demain',o:['Rimes plates (AABB)','Rimes croisées (ABAB)','Rimes embrassées (ABBA)'],a:0,e:'lumière-prière (A, A), chemin-demain (B, B).'},
+  {q:'Fins de vers : soleil / rivage / sommeil / nuage',o:['Rimes plates (AABB)','Rimes croisées (ABAB)','Rimes embrassées (ABBA)'],a:1,e:'soleil (A), rivage (B), sommeil (A), nuage (B).'},
+  {q:'Fins de vers : étoile / matin / chemin / voile',o:['Rimes plates (AABB)','Rimes croisées (ABAB)','Rimes embrassées (ABBA)'],a:2,e:'étoile (A), matin (B), chemin (B), voile (A) : les rimes B sont « embrassées » par les A.'},
+  {q:'Une strophe de 3 vers s’appelle…',o:['un tercet','un quatrain','un distique'],a:0,e:'Distique 2 · tercet 3 · quatrain 4.'},
+  {q:'Un vers de 12 syllabes s’appelle…',o:['un octosyllabe','un alexandrin','un décasyllabe'],a:1,e:'Octosyllabe 8 · décasyllabe 10 · alexandrin 12.'}]},
+ {t:'sort',n:'Allitération ou assonance ?',f:'lire',cons:'Quel son domine dans chaque vers : une consonne ou une voyelle ?',bins:['Allitération (consonne)','Assonance (voyelle)'],items:[
+  ['« Le vent violent vole vers la ville. »',0],['« Il rit, il crie, il vit. »',1],['« Six cents scies sifflent sans cesse. »',0],['« La lune brune, une à une… »',1],['« Les trains tremblent, trottent et traînent. »',0],['« Au château, il fait chaud, il fait beau. »',1]],
+  e:'Allitération : v, s, tr… (consonnes). Assonance : i, u, o… (voyelles).'},
+ {t:'match',n:'Les formes poétiques',f:'lire',cons:'Associe chaque forme à sa définition.',pairs:[
+  ['Poème en vers réguliers','Des vers qui ont le même nombre de syllabes et des rimes'],['Vers libres','Pas de rimes ni de nombre fixe de syllabes'],['Poème en prose','Un texte poétique écrit en paragraphes'],['Calligramme','Les mots dessinent la forme de ce dont parle le poème'],['Sonnet','Deux quatrains et deux tercets']]},
+ {t:'anag',n:'Mots mélangés',f:'lire',cons:'Remets les lettres dans l’ordre.',words:[['STROPHE','Un groupe de vers'],['QUATRAIN','Une strophe de 4 vers'],['ALEXANDRIN','Un vers de 12 syllabes'],['RIME','Le retour d’un même son en fin de vers']]}
+ ]},
+{id:'fr-sens',name:'Le sens des mots',icon:'book',c:'#9c36b5',cs:'light-dark(#f3e3f8,#2f1838)',k:'Vocabulaire · Le sens des mots',
+ ctx:'Les poètes jouent avec le sens des mots. Un même mot peut avoir plusieurs sens, évoquer des idées ou des émotions, et se regrouper avec d’autres autour d’un thème.',
+ comp:['Sens propre et sens figuré','Polysémie','Champ lexical','Connotation','Synonymes et antonymes'],
+ memo:[['Sens propre','Le sens premier, concret du mot : « La glace fond au soleil. »'],
+  ['Sens figuré','Un sens imagé : « Il est resté de glace » (il n’a montré aucune émotion).'],
+  ['Polysémie','Un mot qui a plusieurs sens : une feuille (d’arbre ou de papier).'],
+  ['Champ lexical','Tous les mots qui se rapportent à un même thème : sapin, neige, cadeau, guirlande → Noël.'],
+  ['Connotation','Ce qu’un mot évoque en plus de son sens : le rouge évoque l’amour, la passion ou le danger.'],
+  ['Synonyme et antonyme','Synonyme = même sens (joyeux / gai). Antonyme = sens contraire (joyeux / triste).']],
+ acts:[
+ {t:'sort',n:'Sens propre ou sens figuré ?',f:'voc',cons:'Dans chaque phrase, le mot important est-il employé au sens propre ou au sens figuré ?',bins:['Sens propre','Sens figuré'],items:[
+  ['« Le verre est brisé. »',0],['« Elle a le cœur brisé. »',1],['« Il pleut des cordes. »',1],['« Une pluie fine tombe sur la ville. »',0],['« Ce vendeur a un cœur d’or. »',1],['« Cette bague est en or. »',0]],
+  e:'Au sens figuré, le mot crée une image : on ne parle pas d’un vrai cœur en or !'},
+ {t:'quiz',n:'Champs lexicaux et connotations',f:'voc',qs:[
+  {q:'Quel mot n’appartient pas au champ lexical de la mer ?',o:['vague','écume','marée','cartable'],a:3,e:'Cartable appartient au champ lexical de l’école.'},
+  {q:'« sapin, flocon, guirlande, cadeau » : quel est le champ lexical ?',o:['L’été','Noël','Le sport'],a:1,e:'Tous ces mots se rapportent à Noël.'},
+  {q:'Le mot « nuit » peut évoquer…',o:['le mystère, la peur ou le repos','uniquement 21 heures'],a:0,e:'C’est la connotation : ce que le mot fait ressentir.'},
+  {q:'Le mot « souris » est polysémique car…',o:['il désigne un animal et un outil d’ordinateur','il est long'],a:0,e:'Polysémie = plusieurs sens pour un même mot.'},
+  {q:'Un antonyme de « lumineux » :',o:['brillant','sombre','éclatant'],a:1,e:'Brillant et éclatant sont des synonymes.'}]},
+ {t:'match',n:'Un mot, plusieurs sens',f:'voc',cons:'Associe chaque phrase au bon sens du mot.',pairs:[
+  ['« La feuille tombe de l’arbre. »','Partie d’une plante'],['« Écris ton nom sur la feuille. »','Morceau de papier'],['« Le livreur dépose une caisse de pommes. »','Boîte en carton ou en bois'],['« Je paie à la caisse. »','Lieu où l’on encaisse'],['« Il tourne la page. »','Côté d’une feuille d’un livre'],['« Il a tourné la page sur cette histoire. »','Il est passé à autre chose']]},
+ {t:'anag',n:'Mots mélangés',f:'voc',cons:'Remets les lettres dans l’ordre.',words:[['FIGURE','Le sens … crée une image'],['LEXICAL','Le champ … regroupe les mots d’un thème'],['SYNONYME','Un mot de même sens'],['ANTONYME','Un mot de sens contraire']]}
+ ]},
+{id:'formation',name:'La formation des mots',icon:'blocks',c:'#e67700',cs:'light-dark(#fff0d9,#3a2a12)',k:'Vocabulaire · Construire les mots',
+ ctx:'Beaucoup de mots sont construits comme des Lego : un radical, auquel on ajoute un préfixe ou un suffixe. Connaître ces briques t’aide à comprendre un mot inconnu… et à bien l’écrire.',
+ comp:['Radical','Préfixe','Suffixe','Famille de mots','Mots dérivés et mots composés','in-, im-, il-, ir-'],
+ memo:[['Le radical','La partie qui porte le sens du mot : « vend » dans vendre, vendeur, revendre.'],
+  ['Le préfixe','Placé avant le radical, il change le sens : re- (de nouveau), dé- (le contraire), pré- (avant), anti- (contre), in- (pas), inter- (entre), sur- (au-dessus, en trop).'],
+  ['Le suffixe','Placé après le radical, il change souvent la nature du mot : -eur (celui qui fait), -age (l’action), -able (qu’on peut), -ment (adverbe), -ette (petit).'],
+  ['La famille de mots','Tous les mots qui ont le même radical : terre, terrain, enterrer, souterrain, territoire.'],
+  ['Dérivé ou composé','Mot dérivé : radical + préfixe ou suffixe (relire, chanteur). Mot composé : plusieurs mots réunis (porte-monnaie, arc-en-ciel, pomme de terre).'],
+  ['Attention à l’orthographe','in- devient im- devant m, b, p (impossible), il- devant l (illisible), ir- devant r (irréel) : on double alors la consonne.']],
+ acts:[
+ {t:'match',n:'Le préfixe et son sens',f:'voc',cons:'Associe chaque préfixe à son sens.',pairs:[['re- / ré-','de nouveau (relire)'],['dé- / dés-','l’action contraire (défaire)'],['pré-','avant (prévoir)'],['anti-','contre (antivol)'],['in- / im-','pas, le contraire (inconnu)'],['inter-','entre (international)'],['sur-','au-dessus, en trop (surcharger)']]},
+ {t:'trou',n:'Le contraire avec un préfixe',f:'voc',cons:'Écris le contraire de chaque mot en ajoutant un préfixe. Attention aux consonnes doublées !',items:[
+  {t:'possible → {impossible}'},{t:'lisible → {illisible}'},{t:'responsable → {irresponsable}'},{t:'prudent → {imprudent}'},{t:'connu → {inconnu}'},{t:'légal → {illégal}'},{t:'faire → {défaire}'},{t:'patient → {impatient}'}]},
+ {t:'trou',n:'Former des mots avec un suffixe',f:'voc',cons:'Complète avec un mot de la même famille formé avec un suffixe.',items:[
+  {t:'Celui qui vend est un {vendeur}.'},{t:'Formé sur « rapide », l’adverbe est {rapidement}.'},{t:'L’action de laver est le {lavage}.'},{t:'Un tissu que l’on peut laver est {lavable}.'},{t:'L’action de nettoyer est le {nettoyage}.'},{t:'Une petite maison est une {maisonnette}.'}]},
+ {t:'quiz',n:'Décomposer les mots',f:'voc',qs:[
+  {q:'Comment se décompose « démontable » ?',o:['dé + mont + able','démon + table','dém + ontable'],a:0,e:'Préfixe dé- (le contraire) + radical mont + suffixe -able (que l’on peut).'},
+  {q:'Quel mot n’est pas de la famille de « terre » ?',o:['terrain','enterrer','souterrain','terrible'],a:3,e:'« Terrible » vient de « terreur », pas de « terre ».'},
+  {q:'Dans « lentement », le suffixe -ment forme…',o:['un adverbe','un nom'],a:0,e:'lent → lentement, rapide → rapidement.'},
+  {q:'« Prévoir » signifie…',o:['voir avant','voir de nouveau'],a:0,e:'pré- = avant.'},
+  {q:'Pourquoi écrit-on « illisible » avec deux l ?',o:['in- devient il- devant un l','c’est une exception sans règle'],a:0,e:'il- + lisible = illisible.'}]},
+ {t:'sort',n:'Dérivé ou composé ?',f:'voc',cons:'Ce mot est-il dérivé (préfixe ou suffixe) ou composé (plusieurs mots) ?',bins:['Mot dérivé','Mot composé'],items:[
+  ['chanteur',0],['déplacer',0],['gentiment',0],['relire',0],['chou-fleur',1],['porte-monnaie',1],['arc-en-ciel',1],['pomme de terre',1]]}
+ ]},
+{id:'nature',name:'La nature des mots',icon:'tag',c:'#1971c2',cs:'light-dark(#dcecfb,#152a40)',k:'Grammaire · Les classes de mots',
+ ctx:'Chaque mot appartient à une classe grammaticale : nom, verbe, adjectif… Savoir la reconnaître aide à faire les bons accords, en dictée comme en réécriture.',
+ comp:['Mots variables','Mots invariables','Nom et déterminant','Adjectif et verbe','Pronom','Adverbe, préposition, conjonction'],
+ memo:[['Le nom et le déterminant','Le nom désigne une personne, un animal, une chose ou une idée (soldat, lettre, courage). Le déterminant se place avant lui : le, un, mon, ce, quelques.'],
+  ['L’adjectif qualificatif','Il précise le nom et s’accorde avec lui en genre et en nombre : des tranchées boueuses.'],
+  ['Le verbe','Il exprime une action ou un état et se conjugue : il écrit, nous étions.'],
+  ['Le pronom','Il remplace un nom : il, elle, le, la, lui, leur, qui, que, celui-ci.'],
+  ['Les mots invariables','Adverbe (très, vite, hier, lentement) · préposition (à, de, pour, avec, sans, dans, par, sur) · conjonction de coordination (mais, ou, et, donc, or, ni, car) · conjonction de subordination (que, quand, parce que, si, comme).'],
+  ['Une astuce','Un même mot peut changer de nature : « le » est déterminant devant un nom (le soldat), pronom devant un verbe (je le vois).']],
+ acts:[
+ {t:'sort',n:'Les mots variables',f:'gram',cons:'Range chaque mot dans sa classe.',bins:['Nom','Déterminant','Adjectif','Verbe'],items:[
+  ['lettre',0],['joie',0],['notre',1],['quelques',1],['boueuse',2],['fiers',2],['racontons',3],['partirent',3]]},
+ {t:'sort',n:'Les mots invariables',f:'gram',cons:'Range chaque mot invariable dans sa classe.',bins:['Adverbe','Préposition','Conjonction'],items:[
+  ['lentement',0],['toujours',0],['hier',0],['avec',1],['sans',1],['pour',1],['mais',2],['car',2],['parce que',2]]},
+ {t:'quiz',n:'Un même mot, deux natures',f:'gram',qs:[
+  {q:'« Je le regarde. » Le mot « le » est…',o:['un pronom','un déterminant'],a:0,e:'Il est devant un verbe et remplace un nom.'},
+  {q:'« Le soldat écrit. » Le mot « le » est…',o:['un pronom','un déterminant'],a:1,e:'Il est devant le nom « soldat ».'},
+  {q:'« Le froid était terrible. » Le mot « froid » est…',o:['un nom','un adjectif'],a:0,e:'Il est précédé du déterminant « le ».'},
+  {q:'« Un vent froid souffle. » Le mot « froid » est…',o:['un nom','un adjectif'],a:1,e:'Il précise le nom « vent ».'},
+  {q:'« Il marche vite. » Le mot « vite » est…',o:['un adverbe','un adjectif'],a:0,e:'Il précise le verbe et ne s’accorde pas.'},
+  {q:'« Je sais qu’il viendra. » Le mot « qu’ » est…',o:['une conjonction de subordination','un pronom'],a:0,e:'Il relie deux propositions : je sais / il viendra.'}]},
+ {t:'quiz',n:'Les bonnes astuces',f:'gram',qs:[
+  {q:'Les conjonctions de coordination sont…',o:['mais, ou, et, donc, or, ni, car','que, quand, si, comme'],a:0,e:'« Mais où est donc Ornicar ? »'},
+  {q:'Quel mot est invariable ?',o:['souvent','courageux','lettre'],a:0,e:'Les adverbes ne s’accordent jamais.'},
+  {q:'Dans « des soldats épuisés », « épuisés » s’accorde avec…',o:['soldats','des'],a:0,e:'L’adjectif s’accorde avec le nom qu’il précise.'},
+  {q:'Quel groupe de mots contient un pronom ?',o:['elle leur parle','leurs lettres'],a:0,e:'« leur » devant un verbe est un pronom (invariable) ; « leurs » devant un nom est un déterminant.'}]},
+ {t:'ws',n:'Mots mêlés',f:'gram',size:13,cons:'Trouve les 8 classes de mots. Touche la première lettre, puis la dernière.',words:['NOM','VERBE','ADJECTIF','PRONOM','ADVERBE','PREPOSITION','DETERMINANT','CONJONCTION']}
+ ]},
+{id:'conjugaison',name:'La conjugaison',icon:'clock',c:'#c92a2a',cs:'light-dark(#fde2e2,#3a1818)',k:'Grammaire · Les temps du verbe',
+ ctx:'Présent, imparfait, passé simple, passé composé, futur, conditionnel : choisir le bon temps et la bonne terminaison, c’est indispensable pour raconter, réécrire et réussir sa dictée.',
+ comp:['Identifier un temps','Imparfait et passé simple','Passé composé et accord du participe','Futur et conditionnel','Terminaisons'],
+ memo:[['L’imparfait','Terminaisons : -ais, -ais, -ait, -ions, -iez, -aient. Pour l’arrière-plan, les descriptions et les habitudes : il pleuvait, nous écrivions.'],
+  ['Le passé simple','Pour les actions brèves de premier plan. -er : il chanta, ils chantèrent. Autres verbes : il finit, il prit, il fut, il eut, ils vinrent.'],
+  ['Le passé composé','Auxiliaire avoir ou être au présent + participe passé : j’ai écrit, elle est partie.'],
+  ['Accord du participe passé','Avec être : accord avec le sujet (elles sont parties). Avec avoir : pas d’accord avec le sujet ; accord avec le COD seulement s’il est placé avant (les lettres qu’il a envoyées).'],
+  ['Le futur','Terminaisons : -rai, -ras, -ra, -rons, -rez, -ront : je partirai, nous irons.'],
+  ['Le conditionnel présent','Radical du futur + terminaisons de l’imparfait : je partirais, nous irions. Astuce : à la 1re personne, futur « je partirai » / conditionnel « je partirais » ; mets « nous » pour entendre la différence (nous partirons / nous partirions).']],
+ acts:[
+ {t:'quiz',n:'Quel est ce temps ?',f:'gram',qs:[
+  {q:'nous marchions',o:['imparfait','passé simple','présent'],a:0,e:'-ions : imparfait.'},
+  {q:'ils marchèrent',o:['imparfait','passé simple','futur'],a:1,e:'-èrent : passé simple des verbes en -er.'},
+  {q:'elle est partie',o:['passé composé','imparfait','présent'],a:0,e:'Auxiliaire au présent + participe passé.'},
+  {q:'tu viendras',o:['futur','conditionnel présent'],a:0,e:'-ras : futur.'},
+  {q:'je voudrais',o:['futur','conditionnel présent'],a:1,e:'Radical du futur (voudr-) + terminaison de l’imparfait (-ais).'},
+  {q:'vous prenez',o:['présent','passé simple'],a:0,e:'vous prenez : présent ; vous prîtes : passé simple.'}]},
+ {t:'trou',n:'Raconter au passé',f:'gram',cons:'Conjugue le verbe entre parenthèses au temps demandé.',items:[
+  {t:'Le soldat {écrivait} à sa femme chaque soir.',h:'écrire, imparfait'},{t:'Soudain, un obus {tomba} près de la tranchée.',h:'tomber, passé simple'},{t:'Il {faisait} très froid cette nuit-là.',h:'faire, imparfait'},
+  {t:'Nous {étions} épuisés.',h:'être, imparfait'},{t:'Les hommes {eurent} très peur.',h:'avoir, passé simple'},{t:'Je {pris} mon courage à deux mains.',h:'prendre, passé simple'},{t:'Elle {finit} sa lettre et la {plia}.',h:'finir, puis plier, passé simple'}]},
+ {t:'trou',n:'Passé composé et accords',f:'gram',cons:'Écris le participe passé du verbe entre parenthèses et accorde-le si nécessaire.',items:[
+  {t:'Les soldats sont {partis} en août 1914.',h:'partir'},{t:'Anne a {écrit} son journal pendant deux ans.',h:'écrire'},{t:'Mes amies sont {venues} me voir.',h:'venir'},{t:'Nous avons {fini} nos devoirs.',h:'finir'},
+  {t:'Elle est {née} en 1929.',h:'naître'},{t:'Les lettres qu’il a {envoyées} sont arrivées.',h:'envoyer · attention : COD placé avant'}]},
+ {t:'sort',n:'Imparfait ou passé simple ?',f:'gram',cons:'Dans un récit, cette phrase est-elle à l’arrière-plan ou au premier plan ?',bins:['Imparfait (arrière-plan)','Passé simple (premier plan)'],items:[
+  ['Il pleuvait depuis des jours.',0],['Tout à coup, le sifflet retentit.',1],['Les arbres étaient brisés.',0],['Le capitaine donna l’ordre d’attaquer.',1],['Chaque matin, nous buvions un café froid.',0],['Il sortit de la tranchée.',1]],
+  e:'L’imparfait décrit le décor et les habitudes ; le passé simple fait avancer l’action.'},
+ {t:'trou',n:'Futur ou conditionnel ?',f:'gram',cons:'Conjugue le verbe au temps demandé.',items:[
+  {t:'Demain, je {partirai} tôt.',h:'partir, futur'},{t:'Si j’avais le temps, je {lirais} davantage.',h:'lire, conditionnel'},{t:'Quand tu seras grand, tu {comprendras}.',h:'comprendre, futur'},
+  {t:'J’{aimerais} devenir boulanger.',h:'aimer, conditionnel'},{t:'Nous {irons} en stage lundi.',h:'aller, futur'},{t:'Vous {pourriez} m’aider ?',h:'pouvoir, conditionnel'}]}
+ ]},
+{id:'orthographe',name:'Homophones et accords',icon:'check',c:'#2f9e44',cs:'light-dark(#ddf4e3,#163322)',k:'Orthographe · Les pièges de la dictée',
+ ctx:'a ou à ? et ou est ? -é ou -er ? Ces mots se prononcent pareil mais ne s’écrivent pas pareil. Avec une petite astuce de remplacement, tu ne te tromperas plus.',
+ comp:['a / à, et / est','son / sont, on / ont, ou / où','ces / ses / c’est / s’est','leur / leurs','-é ou -er','Accords dans le groupe nominal'],
+ memo:[['a / à','« a » = verbe avoir : je peux dire « avait ». Sinon, c’est la préposition « à ».'],
+  ['et / est','« est » = verbe être : je peux dire « était ». « et » relie deux mots (= et puis).'],
+  ['son / sont · on / ont','« sont » → « étaient » ; « son » → « mon ». « ont » → « avaient » ; « on » → « il ».'],
+  ['ou / où','« ou » → « ou bien » (un choix). « où » indique le lieu ou le temps.'],
+  ['ces / ses / c’est / s’est','ces → ceux-là (ces lettres-là) · ses → les siens (ses affaires) · c’est → cela est · s’est → devant un participe passé, avec un verbe pronominal (il s’est levé).'],
+  ['-é ou -er ?','Remplace par un verbe comme « vendre » : si tu dis « vendre », écris -er (il faut ranger → il faut vendre) ; si tu dis « vendu », écris -é (j’ai rangé → j’ai vendu).']],
+ acts:[
+ {t:'trou',n:'a ou à ? et ou est ? son ou sont ?',f:'orth',cons:'Choisis le bon mot dans chaque liste.',items:[
+  {t:'Il {a/à=a} écrit une lettre {a/à=à} sa mère.'},{t:'Le ciel {et/est=est} gris {et/est=et} froid.'},{t:'Ses parents {son/sont=sont} venus avec {son/sont=son} frère.'},
+  {t:'{On/Ont=On} raconte que les soldats {on/ont=ont} eu très peur.'},{t:'Tu viens à pied {ou/où=ou} en bus ? Je ne sais pas {ou/où=où} tu habites.'}]},
+ {t:'trou',n:'ces, ses, c’est, s’est, leur, leurs',f:'orth',cons:'Choisis le bon mot dans chaque liste.',items:[
+  {t:'{Ces/Ses/C’est/S’est=Ces} lettres-là sont émouvantes.'},{t:'Elle range {ces/ses/c’est/s’est=ses} affaires dans son sac.'},{t:'{Ces/Ses/C’est/S’est=C’est} la guerre qui a tout changé.'},{t:'Il {ces/ses/c’est/s’est=s’est} levé avant l’aube.'},
+  {t:'Mes voisins promènent {leur/leurs=leurs} deux chiens.'},{t:'Je {leur/leurs=leur} ai donné des nouvelles.'}]},
+ {t:'trou',n:'-é ou -er ?',f:'orth',cons:'Écris le verbe en entier avec la bonne terminaison : -é, -ée, -és, -ées ou -er. Pense à l’astuce « vendre / vendu ».',items:[
+  {t:'Il faut {ranger} les rayons avant l’ouverture.',h:'ranger'},{t:'J’ai {rangé} le rayon des boissons.',h:'ranger'},{t:'Elle va {préparer} sa valise.',h:'préparer'},
+  {t:'Les élèves sont {arrivés} en retard.',h:'arriver'},{t:'Nous devons {terminer} ce travail.',h:'terminer'},{t:'La lettre est {cachetée}.',h:'cacheter'}]},
+ {t:'quiz',n:'Les accords',f:'orth',cons:'Choisis la phrase bien orthographiée.',qs:[
+  {q:'Le groupe nominal',o:['des hommes épuisés','des hommes épuisé','des homme épuisés'],a:0,e:'Tout le groupe nominal s’accorde au pluriel.'},
+  {q:'Sujet et verbe',o:['Les lettres du soldat arrivent.','Les lettres du soldat arrive.'],a:0,e:'Le sujet est « les lettres » (pluriel), pas « soldat ».'},
+  {q:'Accord de l’adjectif',o:['des tranchées boueuses et froides','des tranchées boueux et froid'],a:0,e:'« tranchées » est féminin pluriel.'},
+  {q:'Le verbe avec « qui »',o:['C’est moi qui écris.','C’est moi qui écrit.'],a:0,e:'« qui » remplace « moi » : le verbe se conjugue comme avec « je » (j’écris).'},
+  {q:'Le participe avec être',o:['Elles sont parties tôt.','Elles sont parti tôt.'],a:0,e:'Avec « être », le participe s’accorde avec le sujet.'}]}
+ ]},
+{id:'reecriture',name:'La réécriture',icon:'swap',c:'#e8590c',cs:'light-dark(#ffe8d6,#3a2416)',k:'Brevet · Exercice de réécriture',
+ ctx:'Au brevet, on te demande de réécrire un passage en changeant la personne, le temps ou le nombre. Il faut repérer tous les mots qui changent… et n’en oublier aucun !',
+ comp:['Changer de personne','Changer de temps','Passer au pluriel','Faire deux changements à la fois','Relire ses accords'],
+ memo:[['La méthode','1. Lis la consigne. 2. Repère les mots qui vont changer : verbes, pronoms, déterminants possessifs, accords. 3. Réécris tout le passage. 4. Relis chaque accord.'],
+  ['Changer de personne','je → nous : nous marchons, notre famille, nous nous levons. il → elles : elles écrivent, leur mère, elles sont inquiètes.'],
+  ['Changer de temps','Présent → imparfait (il attend → il attendait), passé simple (il attend → il attendit), passé composé (il attend → il a attendu) ou futur (il attendra).'],
+  ['Ne rien oublier','Les possessifs (mon → notre, sa → leur), les pronoms compléments (me → nous) et les participes passés avec être (je suis allée → nous sommes allées).'],
+  ['Ici, la correction','Écris la phrase ou le texte en entier. La correction ne tient pas compte de la ponctuation ni des majuscules, mais de chaque mot. Pour les petits textes, chaque mot juste te rapporte des points.']],
+ acts:[
+ {t:'rew',n:'Changer de personne',f:'ecr',cons:'Réécris chaque phrase, puis les trois petits textes, en entier. Clique sur « Corriger » à la fin.',items:[
+  {s:'Je marche dans la tranchée et je pense à ma famille.',c:'Remplace « je » par « nous ».',a:['Nous marchons dans la tranchée et nous pensons à notre famille.','Nous marchons dans la tranchée et nous pensons à nos familles.']},
+  {s:'Il écrit à sa mère car il est inquiet.',c:'Remplace « il » par « elles ».',a:['Elles écrivent à leur mère car elles sont inquiètes.','Elles écrivent à leurs mères car elles sont inquiètes.']},
+  {s:'Tu ranges tes affaires et tu pars au lycée.',c:'Remplace « tu » par « vous ».',a:['Vous rangez vos affaires et vous partez au lycée.']},
+  {s:'Je me suis levée tôt et je suis allée au marché.',c:'Remplace « je » par « nous » (il s’agit de plusieurs filles).',a:['Nous nous sommes levées tôt et nous sommes allées au marché.']},
+  {s:'Je me lève tôt ce matin-là. Je prends mon sac et je descends l’escalier en courant. Dans la rue, je retrouve mon meilleur ami qui m’attend devant la boulangerie. Je suis heureuse car mes vacances commencent enfin. Je pense déjà à tous mes projets.',c:'Petit texte : remplace « je » par « elle » et réécris tout le texte. Attention aux pronoms, aux possessifs et aux accords !',long:true,a:['Elle se lève tôt ce matin-là. Elle prend son sac et elle descend l’escalier en courant. Dans la rue, elle retrouve son meilleur ami qui l’attend devant la boulangerie. Elle est heureuse car ses vacances commencent enfin. Elle pense déjà à tous ses projets.']},
+  {s:'Le serveur arrive au restaurant à midi. Il met son tablier et il prépare les tables. Il est attentif et souriant avec les clients. Il apporte les plats sans rien renverser. À la fin du service, il est épuisé mais content.',c:'Petit texte : remplace « Le serveur » par « La serveuse » et réécris tout le texte.',long:true,a:['La serveuse arrive au restaurant à midi. Elle met son tablier et elle prépare les tables. Elle est attentive et souriante avec les clients. Elle apporte les plats sans rien renverser. À la fin du service, elle est épuisée mais contente.']},
+  {s:'Je rentre du lycée vers dix-sept heures. Je pose mon sac dans ma chambre et je prends un goûter. Ensuite, je fais mes devoirs de français. Je relis ma rédaction deux fois. Puis je m’accorde une heure de repos.',c:'Petit texte : remplace « je » par « tu » et réécris tout le texte.',long:true,a:['Tu rentres du lycée vers dix-sept heures. Tu poses ton sac dans ta chambre et tu prends un goûter. Ensuite, tu fais tes devoirs de français. Tu relis ta rédaction deux fois. Puis tu t’accordes une heure de repos.']}]},
+ {t:'rew',n:'Changer de temps',f:'ecr',cons:'Réécris chaque phrase, puis les trois petits textes, en entier. Clique sur « Corriger » à la fin.',items:[
+  {s:'Le soldat attend dans le froid et regarde le ciel.',c:'Réécris à l’imparfait.',a:['Le soldat attendait dans le froid et regardait le ciel.']},
+  {s:'Les obus tombent et les hommes se protègent.',c:'Réécris au passé simple.',a:['Les obus tombèrent et les hommes se protégèrent.']},
+  {s:'Ma mère prépare le petit déjeuner puis elle part travailler.',c:'Réécris au passé composé.',a:['Ma mère a préparé le petit déjeuner puis elle est partie travailler.']},
+  {s:'Nous finissons notre lettre et nous la donnons au facteur.',c:'Réécris au futur.',a:['Nous finirons notre lettre et nous la donnerons au facteur.']},
+  {s:'Chaque été, nous partons chez notre oncle à la campagne. La maison se trouve au bord d’une rivière. Le matin, mon frère et moi allons chercher le pain au village. L’après-midi, nous jouons dans les champs jusqu’au coucher du soleil. Le soir, toute la famille dîne dehors sous les étoiles.',c:'Petit texte : réécris tout le texte à l’imparfait.',long:true,a:['Chaque été, nous partions chez notre oncle à la campagne. La maison se trouvait au bord d’une rivière. Le matin, mon frère et moi allions chercher le pain au village. L’après-midi, nous jouions dans les champs jusqu’au coucher du soleil. Le soir, toute la famille dînait dehors sous les étoiles.']},
+  {s:'Le facteur frappe à la porte. Ma mère ouvre et prend la lettre. Elle reconnaît l’écriture de mon père. Elle s’assoit et lit la lettre en silence. Puis elle sourit enfin.',c:'Petit texte : réécris tout le texte au passé simple.',long:true,a:['Le facteur frappa à la porte. Ma mère ouvrit et prit la lettre. Elle reconnut l’écriture de mon père. Elle s’assit et lut la lettre en silence. Puis elle sourit enfin.']},
+  {s:'Demain, je commence mon stage dans une boulangerie. Je me lève à cinq heures. Le patron m’explique les règles d’hygiène. Nous préparons ensemble les croissants. Le soir, je suis fatigué mais fier.',c:'Petit texte : réécris tout le texte au futur.',long:true,a:['Demain, je commencerai mon stage dans une boulangerie. Je me lèverai à cinq heures. Le patron m’expliquera les règles d’hygiène. Nous préparerons ensemble les croissants. Le soir, je serai fatigué mais fier.']}]},
+ {t:'rew',n:'Réécriture type brevet',f:'ecr',cons:'Comme au brevet : deux changements à la fois. Réécris chaque phrase, puis les trois petits textes, en entier.',items:[
+  {s:'Je suis seul dans la tranchée ; je n’entends que le vent.',c:'Remplace « je » par « ils » et réécris à l’imparfait.',a:['Ils étaient seuls dans la tranchée ; ils n’entendaient que le vent.']},
+  {s:'Elle ouvre son journal et elle lui confie ses secrets.',c:'Remplace « elle » par « nous » et réécris au passé composé.',a:['Nous avons ouvert notre journal et nous lui avons confié nos secrets.','Nous avons ouvert nos journaux et nous leur avons confié nos secrets.']},
+  {s:'L’enfant court vers sa mère et l’embrasse.',c:'Remplace « L’enfant » par « Les enfants » et réécris au passé simple.',a:['Les enfants coururent vers leur mère et l’embrassèrent.','Les enfants coururent vers leurs mères et les embrassèrent.']},
+  {s:'Je quitte la tranchée à l’aube. Je marche longtemps dans la boue et je traverse un village détruit. Je vois des maisons sans toit et des arbres brûlés. Le soir, je rentre épuisé et je pense à ma famille.',c:'Petit texte : remplace « je » par « nous » (plusieurs soldats) et réécris tout le texte au passé composé.',long:true,a:['Nous avons quitté la tranchée à l’aube. Nous avons marché longtemps dans la boue et nous avons traversé un village détruit. Nous avons vu des maisons sans toit et des arbres brûlés. Le soir, nous sommes rentrés épuisés et nous avons pensé à notre famille.','Nous avons quitté la tranchée à l’aube. Nous avons marché longtemps dans la boue et nous avons traversé un village détruit. Nous avons vu des maisons sans toit et des arbres brûlés. Le soir, nous sommes rentrés épuisés et nous avons pensé à nos familles.']},
+  {s:'Je suis assis au fond de la classe. Je regarde par la fenêtre et je rêve de grandes vacances. Le professeur m’appelle mais je n’entends rien. Mes camarades rient de moi. Je rougis jusqu’aux oreilles.',c:'Petit texte : remplace « je » par « il » et réécris tout le texte à l’imparfait.',long:true,a:['Il était assis au fond de la classe. Il regardait par la fenêtre et il rêvait de grandes vacances. Le professeur l’appelait mais il n’entendait rien. Ses camarades riaient de lui. Il rougissait jusqu’aux oreilles.']},
+  {s:'Nous arrivons à la gare en retard. Nous courons sur le quai avec nos valises. Le train part sous nos yeux. Nous restons immobiles, déçues. Enfin, nous appelons notre mère.',c:'Petit texte : remplace « nous » (des filles) par « elles » et réécris tout le texte au passé simple.',long:true,a:['Elles arrivèrent à la gare en retard. Elles coururent sur le quai avec leurs valises. Le train partit sous leurs yeux. Elles restèrent immobiles, déçues. Enfin, elles appelèrent leur mère.']}]},
+ {t:'quiz',n:'Ne rien oublier',f:'ecr',qs:[
+  {q:'« Je range mes affaires. » avec « nous » devient…',o:['Nous rangeons nos affaires.','Nous rangeons mes affaires.'],a:0,e:'Le possessif change aussi : mes → nos.'},
+  {q:'« Elle est partie. » avec « ils » devient…',o:['Ils sont partis.','Ils sont partie.'],a:0,e:'Avec être, le participe s’accorde avec le nouveau sujet.'},
+  {q:'« Il voit la mer. » au passé simple devient…',o:['Il vit la mer.','Il voya la mer.'],a:0,e:'voir → il vit, ils virent.'},
+  {q:'Dans une réécriture, je dois recopier…',o:['tout le passage, même les mots qui ne changent pas','seulement les mots modifiés'],a:0,e:'On réécrit le passage en entier.'}]}
+ ]},
+{id:'dictees',name:'Mes dictées',icon:'ear',c:'#0b7285',cs:'light-dark(#d9f1f5,#13303a)',k:'Orthographe · Dictées audio',
+ ctx:'Branche tes écouteurs : l’ordinateur ou le téléphone te lit la dictée. Écoute d’abord le texte en entier, puis écris-le phrase par phrase. La correction est immédiate et te montre chaque mot à retravailler.',
+ link:{h:'https://bescherelle.com/dictees-audio',t:'Pour t’entraîner encore : les dictées audio du site Bescherelle'},
+ comp:['Écouter et écrire','Accords sujet-verbe','Accords dans le groupe nominal','Participe passé','Homophones','Se relire'],
+ memo:[['Avant d’écrire','Écoute tout le texte une première fois sans écrire, pour comprendre l’histoire : qui parle ? un garçon ou une fille ? au présent ou au passé ?'],
+  ['Pendant la dictée','Écris phrase par phrase. Tu peux réécouter une phrase. La voix marque les pauses : aide-toi d’elles pour placer la ponctuation.'],
+  ['Relire en trois fois','1. Les verbes : qui est le sujet ? 2. Les groupes nominaux : déterminant, nom et adjectif s’accordent. 3. Les pièges : homophones, participes passés, -é / -er.'],
+  ['Les accents comptent','Un mot sans son accent, ou avec une faute de majuscule en début de phrase, compte comme une erreur. La ponctuation n’est pas notée ici, mais pense à la mettre.'],
+  ['Si tu n’as pas de son','Clique sur « Pas de son » : le texte s’affiche pour qu’un adulte ou un camarade te le lise à voix haute. Ne le regarde pas !']],
+ acts:[
+ {t:'dict',n:'Dictée 1 · Un souvenir d’enfance',f:'orth',cons:'Écris la dictée. Mots à bien orthographier : grands-parents, chaque, chocolat, cousins, tombée, aujourd’hui, souvenirs, gravés.',
+  text:'Quand j’étais enfant, je passais les vacances de Noël chez mes grands-parents. Chaque matin, ma grand-mère préparait un chocolat chaud qu’elle posait sur la grande table de la cuisine. Mes cousins et moi, nous courions dans la neige jusqu’à la tombée de la nuit. Le soir, les histoires que racontait mon grand-père nous faisaient rêver. Aujourd’hui encore, ces souvenirs restent gravés dans ma mémoire.'},
+ {t:'dict',n:'Dictée 2 · Une lettre du front',f:'orth',cons:'Un soldat (inventé pour ce cahier) écrit à sa femme. Mots à bien orthographier : lueur, tranchées, véritables, obus, au-dessus, inquiète, camarades.',
+  text:'Ma chère Louise, je t’écris quelques mots à la lueur d’une bougie. Depuis trois jours, la pluie n’a pas cessé et nos tranchées sont devenues de véritables rivières de boue. Les obus sifflent au-dessus de nos têtes, mais je pense à toi et à notre petit garçon. Ne t’inquiète pas trop : les camarades sont courageux et nous nous serrons les coudes. J’espère rentrer bientôt pour vous embrasser tous les deux.'},
+ {t:'dict',n:'Dictée 3 · Mon premier jour de stage',f:'orth',cons:'La narratrice est une fille : pense aux accords ! Mots à bien orthographier : responsable, accueillie, équipe, étiqueter, produits, fatiguée, fière.',
+  text:'Lundi matin, je suis arrivée devant le magasin avec un peu d’avance. La responsable m’a accueillie avec un grand sourire et m’a présenté toute l’équipe. Ensuite, elle m’a confié une mission : ranger les rayons et étiqueter les nouveaux produits. Les heures sont passées très vite. Le soir, j’étais fatiguée mais fière, car j’avais découvert un métier qui me plaisait vraiment.'},
+ {t:'dict',n:'Dictée 4 · Une soirée d’hiver',f:'orth',cons:'Attention aux homophones et aux participes passés. Mots à bien orthographier : passants, réfugiaient, illuminées, immense, marrons, instants, précieux.',
+  text:'Ce soir-là, il neigeait sur la ville. Les passants pressaient le pas et se réfugiaient dans les boutiques illuminées. Ses amis l’attendaient au coin de la rue, où brillait un immense sapin. Ils ont acheté des marrons chauds et ont ri ensemble pendant des heures. C’est à ce moment qu’elle a compris que ces petits instants de bonheur étaient les plus précieux.'}
+ ]},
+{id:'defi',name:'Le défi final',icon:'trophy',c:'#f08c00',cs:'light-dark(#fff0d6,#3a2a10)',k:'Bilan · Tout le cahier',
+ ctx:'Dernière ligne droite ! Ce défi mélange tout ce que tu as révisé : autobiographie, poésie, vocabulaire, grammaire et orthographe. Prêt pour le diplôme ?',
+ comp:['Tout le cahier'],
+ memo:[['Le conseil','Prends ton temps, relis chaque question et pense aux astuces des fiches « Je retiens ».']],
+ acts:[
+ {t:'quiz',n:'Le grand quiz',f:'lire',qs:[
+  {q:'Dans une autobiographie, l’auteur, le narrateur et le personnage principal sont…',o:['la même personne','trois personnes différentes'],a:0,e:'C’est ce qui définit l’autobiographie.'},
+  {q:'« La ville est un océan de lumières. » Quelle figure de style ?',o:['une métaphore','une comparaison'],a:0,e:'Pas d’outil de comparaison.'},
+  {q:'Le préfixe d’« impossible » signifie…',o:['pas, le contraire','de nouveau'],a:0,e:'im- = in- devant p.'},
+  {q:'« Ils partirent à l’aube. » Le verbe est au…',o:['passé simple','imparfait'],a:0,e:'-irent : passé simple.'},
+  {q:'Un texte qui veut toucher les émotions du lecteur cherche à…',o:['persuader','convaincre'],a:0,e:'Persuader = émouvoir.'},
+  {q:'« soleil / rivage / sommeil / nuage » : les rimes sont…',o:['croisées','embrassées'],a:0,e:'ABAB.'}]},
+ {t:'trou',n:'Le défi orthographe',f:'orth',cons:'Choisis le bon mot ou conjugue le verbe.',items:[
+  {t:'Elle {a/à=a} envoyé une carte {a/à=à} ses cousins.'},{t:'{Ces/Ses/C’est/S’est=C’est} le plus beau jour de ma vie.'},{t:'Hier, nous {sommes} allés au cinéma.',h:'être, présent'},
+  {t:'Les vendeuses sont {arrivées} tôt.',h:'arriver'},{t:'Si j’étais riche, je {voyagerais} partout.',h:'voyager, conditionnel'},{t:'Il faut {réviser} ses leçons.',h:'réviser'}]}
+ ]}
+];
+
+ESC.forEach(e=>e.acts.forEach((a,i)=>a.id=e.id+'-'+i));
+const ALL=ESC.flatMap(e=>e.acts);
+
+/* ======================== ÉTAT ======================== */
+const MAT={pro:'Enseignement professionnel',fr:'Français',hg:'Histoire',ma:'Mathématiques'};
+const MATI={pro:'shop',fr:'quill',hg:'globe',ma:'calc'},MATC={pro:'#e5402a',fr:'#c2185b',hg:'#795548',ma:'#0b7285'};
+const matList=()=>Object.keys(MAT).filter(m=>ESC.some(e=>e.mat===m));
+ESC.forEach(e=>{e.mat=e.mat||'fr'});
+const KEY='cahier-vacances-3pm-v1';
+let S={nom:'',classe:'3PM',best:{},det:{}};
+try{const r=localStorage.getItem(KEY);if(r){const o=JSON.parse(r);if(o&&typeof o==='object')S={nom:String(o.nom||''),classe:String(o.classe||'3PM'),best:o.best&&typeof o.best==='object'?o.best:{},det:o.det&&typeof o.det==='object'?o.det:{}};}}catch(e){}
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}};
+const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
+const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const shuf=a=>{const b=[...a];for(let i=b.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[b[i],b[j]]=[b[j],b[i]]}return b};
+const st=p=>p==null?0:p>=.9?3:p>=.7?2:p>=.4?1:0;
+const starsOf=id=>S.best[id]==null?0:st(S.best[id]);
+const totStars=()=>ALL.reduce((s,a)=>s+starsOf(a.id),0);
+const escDone=e=>e.acts.every(a=>S.best[a.id]!=null);
+const fr=n=>{const r=Math.round(n*100)/100;return r.toLocaleString('fr-FR',{maximumFractionDigits:2})};
+const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const slug=s=>(s||'').normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/[^A-Za-z0-9]+/g,'-').replace(/^-|-$/g,'').slice(0,50)||'sans-nom';
+const hsh=t=>{let h=5381;for(let i=0;i<t.length;i++)h=((h<<5)+h+t.charCodeAt(i))>>>0;return h.toString(36)};
+const SEL='cahier-3pm·Frison';
+let prof=false;try{prof=sessionStorage.getItem('cahier-prof-3pm')==='1'}catch(e){}
+
+/* ======================== CONFETTIS / TOAST ======================== */
+const cv=$('#fx'),cx=cv.getContext('2d');
+function confetti(){ if(RM) return; cv.width=innerWidth;cv.height=innerHeight;
+ const col=['#e5402a','#16b38a','#f2b70c','#6b3fd4','#E0156C','#0E6E68'];
+ const P=Array.from({length:110},()=>({x:innerWidth/2+(Math.random()-.5)*260,y:innerHeight*.35,vx:(Math.random()-.5)*11,vy:-Math.random()*11-4,s:5+Math.random()*6,c:col[Math.floor(Math.random()*col.length)],r:Math.random()*6,vr:(Math.random()-.5)*.3}));
+ let f=0;const tick=()=>{f++;cx.clearRect(0,0,cv.width,cv.height);P.forEach(p=>{p.vy+=.25;p.x+=p.vx;p.y+=p.vy;p.r+=p.vr;cx.save();cx.translate(p.x,p.y);cx.rotate(p.r);cx.fillStyle=p.c;cx.fillRect(-p.s/2,-p.s/2,p.s,p.s*.6);cx.restore()});if(f<200)requestAnimationFrame(tick);else cx.clearRect(0,0,cv.width,cv.height)};tick();}
+let tT;function toast(h){const t=$('#toast');t.innerHTML=h;t.classList.add('show');clearTimeout(tT);tT=setTimeout(()=>t.classList.remove('show'),3200)}
+
+function finish(a,p,d){
+ const e=ESC.find(x=>x.acts.includes(a)), wasDone=escDone(e);
+ p=Math.max(0,Math.min(1,p)); const prev=S.best[a.id], old=S.det[a.id]||{n:0};
+ const rec={n:(old.n||0)+1,t:new Date().toLocaleDateString('fr-FR'),d:old.d||[]};
+ if(prev==null||p>=prev){S.best[a.id]=p;rec.d=(d||[]).slice(0,12).map(x=>String(x).slice(0,220))}
+ S.det[a.id]=rec; save();
+ const n=st(p); toast(`${stars(n)} <span>${n===3?'Parfait !':n===2?'Très bien !':n===1?'C’est un début, tu peux recommencer.':'Relis la correction et retente ta chance.'}</span>`);
+ if(n===3) confetti();
+ drawCover(); $('#tot').textContent=totStars();
+ const tab=$(`.exh[data-a="${a.id}"] .sc`); if(tab) tab.innerHTML=stars(starsOf(a.id));
+ const cm=$('#chm'); if(cm){const k=e.acts.filter(x=>S.best[x.id]!=null).length;cm.style.width=k/e.acts.length*100+'%';$('#chn').textContent=`${k} / ${e.acts.length} exercices faits`}
+ if(!wasDone&&escDone(e)){ setTimeout(()=>{toast(`Chapitre « ${esc(e.name)} » terminé : ton corrigé est débloqué !`);confetti();const cb=$('#corbox');if(cb)cb.outerHTML=corBox(e)},1400); }
+ return `<div class="res"><span class="big">${Math.round(p*100)} %</span>${stars(n)}<span>${n===3?'Bravo, c’est maîtrisé.':'Ton meilleur score est gardé. Tu peux recommencer.'}</span><button class="btn ghost small redo" data-redo="${a.id}">Refaire l’exercice</button></div>`;
+}
+
+/* ======================== COUVERTURE ======================== */
+function drawCover(){
+ if(matList().length>1){$('#stk').innerHTML=matList().map((m,i)=>{const ch=ESC.filter(e=>e.mat===m),acts=ch.flatMap(e=>e.acts),n=acts.filter(a=>S.best[a.id]!=null).length,done=ch.every(escDone);
+  return `<button class="stk" data-go="m-${m}" style="--c:${MATC[m]};--r:${[-5,4,-3,6][i%4]}deg" aria-label="${esc(MAT[m])}"><span class="sti">${IC[MATI[m]]||IC.star}</span><span class="stt">${esc(MAT[m])}</span><span class="stp">${ch.length} chapitre${ch.length>1?'s':''} · ${n}/${acts.length}</span>${done?'<span class="ok">✓</span>':''}</button>`}).join('');return}
+ $('#stk').innerHTML=ESC.map((e,i)=>{const done=escDone(e),n=e.acts.filter(a=>S.best[a.id]!=null).length;
+  return `<button class="stk" data-go="${e.id}" style="--c:${e.c};--r:${[-6,4,-3,7,-5,3,-4,5,-2,6,-5,3][i%12]}deg" aria-label="Chapitre ${i+1} : ${esc(e.name)}"><span class="sti">${IC[e.icon]||IC.star}</span><span class="stn">${i+1}</span><span class="stt">${esc(e.name)}</span><span class="stp">${n}/${e.acts.length}</span>${done?'<span class="ok">✓</span>':''}</button>`}).join('');
+}
+$('#stk').addEventListener('click',e=>{const g=e.target.closest('[data-go]');if(g)location.hash=g.dataset.go});
+const nom=$('#nom');nom.value=S.nom;nom.addEventListener('input',()=>{S.nom=nom.value.slice(0,60);save()});
+
+/* ======================== ACTIVITÉS ======================== */
+const LET='ABCDEFG';
+const R={};
+R.flash=(a,el)=>{
+ const seen=new Set();
+ el.innerHTML=`<div class="cards">${a.cards.map((c,i)=>`<button class="fc" aria-pressed="false" data-i="${i}"><div class="in"><div class="f"><b>${esc(c[0])}</b><small>Retourner la carte</small></div><div class="b">${esc(c[1])}</div></div></button>`).join('')}</div>
+ <div class="row"><div class="meter"><i></i></div><span class="cnt">0 / ${a.cards.length}</span><button class="btn ghost shf">Mélanger</button></div><div class="out"></div>`;
+ const upd=()=>{$('.meter i',el).style.width=seen.size/a.cards.length*100+'%';$('.cnt',el).textContent=`${seen.size} / ${a.cards.length}`;if(seen.size===a.cards.length&&!el.dataset.ok){el.dataset.ok=1;$('.out',el).innerHTML=finish(a,1)}};
+ el.addEventListener('click',e=>{const c=e.target.closest('.fc');if(c){const on=c.getAttribute('aria-pressed')!=='true';c.setAttribute('aria-pressed',on);seen.add(+c.dataset.i);upd()}
+  if(e.target.closest('.shf')){const g=$('.cards',el);shuf([...g.children]).forEach(n=>g.appendChild(n))}});
+};
+R.match=(a,el)=>{
+ let sel=null,miss=0,ok=0;const order=shuf(a.pairs.map((_,i)=>i));
+ el.innerHTML=`<div class="mt"><div class="col">${a.pairs.map((p,i)=>`<button class="mi t" data-l="${i}" aria-pressed="false"><span class="n">${i+1}</span>${esc(p[0])}</button>`).join('')}</div>
+ <div class="col">${order.map(i=>`<button class="mi" data-r="${i}"><span class="n"></span>${esc(a.pairs[i][1])}</button>`).join('')}</div></div><div class="out"></div>`;
+ el.addEventListener('click',e=>{const l=e.target.closest('[data-l]'),r=e.target.closest('[data-r]');
+  if(l&&!l.classList.contains('done')){$$('[data-l]',el).forEach(b=>b.setAttribute('aria-pressed','false'));l.setAttribute('aria-pressed','true');sel=l}
+  if(r&&!r.classList.contains('done')){ if(!sel){r.classList.add('shake');setTimeout(()=>r.classList.remove('shake'),400);toast('Choisis d’abord un mot à gauche.');return}
+   if(sel.dataset.l===r.dataset.r){ok++;const n=ok;sel.classList.add('done');r.classList.add('done');sel.setAttribute('aria-pressed','false');$('.n',r).textContent=$('.n',sel).textContent;sel.disabled=r.disabled=true;sel=null;
+    if(ok===a.pairs.length)$('.out',el).innerHTML=finish(a,(a.pairs.length-miss*.5)/a.pairs.length,miss?[`${miss} erreur${miss>1?'s':''} d’association avant de trouver toutes les paires`]:[])}
+   else{miss++;[sel,r].forEach(b=>{b.classList.add('shake','bad');setTimeout(()=>b.classList.remove('shake','bad'),500)})}}});
+};
+R.sort=(a,el)=>{
+ const items=shuf(a.items.map((it,i)=>({t:it[0],b:it[1],i})));const ch={};
+ el.innerHTML=`<div class="sr">${items.map(it=>`<div class="si" data-i="${it.i}"><span>${esc(it.t)}</span><div class="bins">${a.bins.map((b,j)=>`<button data-b="${j}" aria-pressed="false">${esc(b)}</button>`).join('')}</div></div>`).join('')}</div>
+ <div class="row"><button class="btn chk" disabled>Vérifier</button><button class="btn ghost rst">Recommencer</button></div><div class="out"></div>`;
+ el.addEventListener('click',e=>{const b=e.target.closest('[data-b]');
+  if(b&&!el.dataset.checked){const r=b.closest('.si');$$('[data-b]',r).forEach(x=>x.setAttribute('aria-pressed','false'));b.setAttribute('aria-pressed','true');ch[r.dataset.i]=+b.dataset.b;$('.chk',el).disabled=Object.keys(ch).length<a.items.length}
+  if(e.target.closest('.chk')){el.dataset.checked=1;let g=0;const d=[];$$('.si',el).forEach(r=>{const it=a.items[r.dataset.i],ok=ch[r.dataset.i]===it[1];if(ok)g++;else d.push(`${it[0]} → ${a.bins[ch[r.dataset.i]]} (attendu : ${a.bins[it[1]]})`);r.classList.add(ok?'good':'bad');if(!ok)r.insertAdjacentHTML('beforeend',`<div class="exp">Réponse : ${esc(a.bins[it[1]])}</div>`)});
+   $('.chk',el).disabled=true;$('.out',el).innerHTML=finish(a,g/a.items.length,d)+(a.e?`<p class="exp">${esc(a.e)}</p>`:'')}
+  if(e.target.closest('.rst')){el.dataset.checked='';el.replaceWith(el=el.cloneNode(false));R.sort(a,el)}});
+};
+R.order=(a,el)=>{
+ el.innerHTML=`<div class="ob"></div><div class="op">${(()=>{let o;do{o=shuf(a.items.map((t,i)=>i))}while(o.every((v,i)=>v===i));return o})().map(i=>`<button class="oc" data-o="${i}">${esc(a.items[i])}</button>`).join('')}</div>
+ <div class="row"><button class="btn chk" disabled>Vérifier</button><button class="btn ghost rst">Recommencer</button></div><div class="out"></div>`;
+ const ob=$('.ob',el),op=$('.op',el);
+ el.addEventListener('click',e=>{const c=e.target.closest('.oc');
+  if(c&&!el.dataset.checked){(c.parentElement===op?ob:op).appendChild(c);$('.chk',el).disabled=ob.children.length<a.items.length}
+  if(e.target.closest('.chk')){el.dataset.checked=1;let g=0;[...ob.children].forEach((c,i)=>{const ok=+c.dataset.o===i;if(ok)g++;c.classList.add(ok?'good':'bad')});
+   $('.chk',el).disabled=true;$('.out',el).innerHTML=finish(a,g/a.items.length,g<a.items.length?['Ordre donné : '+[...ob.children].map(c=>+c.dataset.o+1).join(' – ')+' (attendu : '+a.items.map((t,i)=>i+1).join(' – ')+')']:[])+(g<a.items.length?`<p class="exp"><b>Le bon ordre :</b> ${a.items.map((t,i)=>`${i+1}. ${esc(t)}`).join(' · ')}</p>`:'')+(a.e?`<p class="exp">${esc(a.e)}</p>`:'')}
+  if(e.target.closest('.rst')){el.dataset.checked='';el.replaceWith(el=el.cloneNode(false));R.order(a,el)}});
+};
+R.quiz=(a,el)=>{
+ let done=0,g=0;const d=[];
+ el.innerHTML=`<div class="qz">${a.qs.map((q,i)=>`<div class="qc" data-q="${i}"><div class="qn">Question ${i+1} sur ${a.qs.length}</div><h4>${esc(q.q)}</h4><div class="opts">${q.o.map((o,j)=>`<button class="opt" data-j="${j}"><span class="l">${LET[j]}</span>${esc(o)}</button>`).join('')}</div></div>`).join('')}</div><div class="out"></div>`;
+ el.addEventListener('click',e=>{const b=e.target.closest('.opt');if(!b||b.disabled)return;const c=b.closest('.qc'),q=a.qs[c.dataset.q],j=+b.dataset.j;
+  $$('.opt',c).forEach(x=>x.disabled=true);const ok=j===q.a;if(ok)g++;else d.push(`${q.q} → ${q.o[j]} (attendu : ${q.o[q.a]})`);done++;
+  b.classList.add(ok?'good':'bad');if(!ok){b.classList.add('shake');$$('.opt',c)[q.a].classList.add('good')}
+  c.insertAdjacentHTML('beforeend',`<p class="exp"><b>${ok?'Exact.':'Pas tout à fait.'}</b> ${esc(q.e)}</p>`);
+  if(done===a.qs.length)$('.out',el).innerHTML=finish(a,g/a.qs.length,d)});
+};
+const num=s=>{const t=String(s).replace(/[\s\u00a0\u202f€%]/g,'').replace(/[−–]/g,'-').replace(/^\+/,'').replace(/,/g,'.');const fq=t.match(/^(-?\d*\.?\d+)\/(\d*\.?\d+)$/);if(fq){const d=parseFloat(fq[2]);return d?parseFloat(fq[1])/d:null}if(!/^-?\d*\.?\d+$/.test(t))return null;return parseFloat(t)};
+R.calc=(a,el)=>{
+ const first={},fv={};let ans=0;
+ const cd=()=>a.qs.map((q,i)=>first[i]?null:`${q.q} → ${fv[i]==null?'solution affichée sans réponse':fv[i].toLocaleString('fr-FR')+' '+q.u} (attendu : ${(Math.round(q.a*100)/100).toLocaleString('fr-FR')} ${q.u})`).filter(Boolean);
+ const tb=a.table?`<div class="scroll"><table><thead><tr>${a.table.h.map(h=>`<th>${esc(h)}</th>`).join('')}</tr></thead><tbody>${a.table.r.map(r=>`<tr>${r.map(c=>`<td>${esc(c)}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`:'';
+ const fb=a.fx?`<div class="fbox"><b>${IC.calc} Les formules utiles</b><ul>${a.fx.map(f=>`<li>${esc(f)}</li>`).join('')}</ul></div>`:'';
+ el.innerHTML=`${fb}<div class="ctx">${esc(a.ctx)}${tb}</div>${a.qs.map((q,i)=>`<div class="cq" data-q="${i}"><p>${i+1}. ${esc(q.q)}</p><div class="cin"><input inputmode="decimal" aria-label="Réponse ${i+1}" autocomplete="off"><span class="u">${esc(q.u)}</span><button class="btn small ok">Vérifier</button><button class="btn ghost small sol" hidden>Voir la solution</button></div><div class="fb"></div></div>`).join('')}<div class="out"></div>`;
+ const check=c=>{const i=c.dataset.q,q=a.qs[i],inp=$('input',c),v=num(inp.value);
+  if(v==null){$('.fb',c).innerHTML='<p class="exp">Écris un nombre, par exemple 12,5.</p>';return}
+  const ok=Math.abs(v-q.a)<=q.tol;
+  if(first[i]==null){first[i]=ok;fv[i]=v;ans++}
+  c.classList.remove('good','bad');void c.offsetWidth;c.classList.add(ok?'good':'bad');if(!ok)c.classList.add('shake');setTimeout(()=>c.classList.remove('shake'),400);
+  if(ok){inp.disabled=true;$('.ok',c).disabled=true;$('.sol',c).hidden=true;$('.fb',c).innerHTML=`<div class="fx">${esc(q.x)}</div>`}
+  else{$('.sol',c).hidden=false;$('.fb',c).innerHTML='<p class="exp">Pas encore. Vérifie ton calcul et réessaie (seul le premier essai compte pour les étoiles).</p>'}
+  if(ans===a.qs.length&&!el.dataset.ok){el.dataset.ok=1;$('.out',el).innerHTML=finish(a,Object.values(first).filter(Boolean).length/a.qs.length,cd())}};
+ el.addEventListener('click',e=>{const c=e.target.closest('.cq');if(!c)return;
+  if(e.target.closest('.ok'))check(c);
+  if(e.target.closest('.sol')){const i=c.dataset.q;$('.fb',c).innerHTML=`<div class="fx">${esc(a.qs[i].x)}</div>`;$('input',c).disabled=true;$('.ok',c).disabled=true;e.target.closest('.sol').hidden=true;
+   if(first[i]==null){first[i]=false;ans++;if(ans===a.qs.length&&!el.dataset.ok){el.dataset.ok=1;$('.out',el).innerHTML=finish(a,Object.values(first).filter(Boolean).length/a.qs.length,cd())}}}});
+ el.addEventListener('keydown',e=>{if(e.key==='Enter'&&e.target.matches('.cq input')){e.preventDefault();check(e.target.closest('.cq'))}});
+};
+R.anag=(a,el)=>{
+ const res={};let n=0;
+ const mix=w=>{let s;do{s=shuf([...w]).join('')}while(s===w&&w.length>2);return s};
+ el.innerHTML=`<div class="an">${a.words.map((w,i)=>`<div class="aw" data-w="${i}"><p><b>${i+1}.</b> ${esc(w[1])} <span class="exp">(${w[0].length} lettres)</span></p><div class="slots">${[...w[0]].map(()=>'<span class="sl"></span>').join('')}</div><div class="tiles">${[...mix(w[0])].map((l,k)=>`<button class="tl" data-k="${k}" aria-label="Lettre ${l}">${l}</button>`).join('')}</div><div class="row"><button class="btn ghost small ef">Effacer</button><button class="btn ghost small pass">Voir le mot</button></div></div>`).join('')}</div><div class="out"></div>`;
+ const end=(box,i,ok)=>{res[i]=ok;n++;box.classList.add(ok?'good':'bad');$$('.tl',box).forEach(t=>t.disabled=true);$$('.row button',box).forEach(b=>b.disabled=true);
+  if(n===a.words.length)$('.out',el).innerHTML=finish(a,Object.values(res).filter(Boolean).length/a.words.length,a.words.filter((w,k)=>!res[k]).map(w=>'Mot non trouvé : '+w[0]))};
+ el.addEventListener('click',e=>{const box=e.target.closest('.aw');if(!box)return;const i=box.dataset.w,w=a.words[i][0],sl=$$('.sl',box);
+  const t=e.target.closest('.tl');
+  if(t&&!t.disabled){const s=sl.find(x=>!x.textContent);if(!s)return;s.textContent=t.textContent;s.classList.add('on');s.dataset.k=t.dataset.k;t.disabled=true;
+   if(sl.every(x=>x.textContent)){const g=sl.map(x=>x.textContent).join('');if(g===w)end(box,i,true);else{box.classList.add('shake');setTimeout(()=>{box.classList.remove('shake');sl.forEach(x=>{x.textContent='';x.classList.remove('on')});$$('.tl',box).forEach(x=>x.disabled=false)},450)}}}
+  if(e.target.closest('.ef')){sl.forEach(x=>{x.textContent='';x.classList.remove('on')});$$('.tl',box).forEach(x=>x.disabled=false)}
+  if(e.target.closest('.pass')){sl.forEach((x,k)=>{x.textContent=w[k];x.classList.add('on')});end(box,i,false)}});
+};
+R.ws=(a,el)=>{
+ const N=13;let seed=20261219;const rnd=()=>{seed=(seed*1103515245+12345)%2147483648;return seed/2147483648};
+ const D=[[1,0],[0,1],[1,1],[-1,0],[0,-1],[1,-1],[-1,1],[-1,-1]];
+ let G,place;
+ for(let tries=0;tries<50;tries++){G=Array.from({length:N},()=>Array(N).fill(''));place={};let okAll=true;
+  for(const w of [...a.words].sort((x,y)=>y.length-x.length)){let ok=false;
+   for(let k=0;k<400&&!ok;k++){const [dx,dy]=D[Math.floor(rnd()*(k<200?3:8))],x=Math.floor(rnd()*N),y=Math.floor(rnd()*N),ex=x+dx*(w.length-1),ey=y+dy*(w.length-1);
+    if(ex<0||ey<0||ex>=N||ey>=N)continue;let fit=true;for(let i=0;i<w.length;i++){const c=G[y+dy*i][x+dx*i];if(c&&c!==w[i]){fit=false;break}}
+    if(fit){for(let i=0;i<w.length;i++)G[y+dy*i][x+dx*i]=w[i];place[w]=[x,y,dx,dy];ok=true}}
+   if(!ok){okAll=false;break}}
+  if(okAll)break}
+ const AB='ABCDEFGHIJKLMNOPRSTUVE';for(let y=0;y<N;y++)for(let x=0;x<N;x++)if(!G[y][x])G[y][x]=AB[Math.floor(rnd()*AB.length)];
+ const found=new Set();let start=null,shown=false;
+ el.innerHTML=`<div class="wsw"><div class="grid" style="grid-template-columns:repeat(${N},minmax(0,1fr))">${G.map((r,y)=>r.map((c,x)=>`<button class="cell" data-x="${x}" data-y="${y}" aria-label="${c}, ligne ${y+1} colonne ${x+1}">${c}</button>`).join('')).join('')}</div>
+ <div><ul class="wl">${a.words.map(w=>`<li data-w="${w}">${w}</li>`).join('')}</ul><div class="row"><span class="cnt">0 / ${a.words.length} mots</span><button class="btn ghost small rev">Voir les solutions</button></div><div class="out"></div></div></div>`;
+ const cell=(x,y)=>$(`.cell[data-x="${x}"][data-y="${y}"]`,el);
+ const mark=w=>{const [x,y,dx,dy]=place[w];for(let i=0;i<w.length;i++)cell(x+dx*i,y+dy*i).classList.add('found');$(`li[data-w="${w}"]`,el).classList.add('f')};
+ const over=()=>{$('.out',el).innerHTML=finish(a,found.size/a.words.length,found.size<a.words.length?['Mots non trouvés : '+a.words.filter(w=>!found.has(w)).join(', ')]:[]);$('.rev',el).disabled=true};
+ el.addEventListener('click',e=>{const c=e.target.closest('.cell');
+  if(c&&!shown){const x=+c.dataset.x,y=+c.dataset.y;
+   if(!start){start=[x,y];c.classList.add('sel');return}
+   const [sx,sy]=start;cell(sx,sy).classList.remove('sel');start=null;const ddx=Math.sign(x-sx),ddy=Math.sign(y-sy),len=Math.max(Math.abs(x-sx),Math.abs(y-sy))+1;
+   if((x-sx!==0&&y-sy!==0&&Math.abs(x-sx)!==Math.abs(y-sy))||len<2){c.classList.add('shake');setTimeout(()=>c.classList.remove('shake'),400);return}
+   let s='';for(let i=0;i<len;i++)s+=G[sy+ddy*i][sx+ddx*i];const r=[...s].reverse().join('');
+   const w=a.words.find(w=>!found.has(w)&&(w===s||w===r));
+   if(w){found.add(w);place[w]=w===s?[sx,sy,ddx,ddy]:[x,y,-ddx,-ddy];mark(w);$('.cnt',el).textContent=`${found.size} / ${a.words.length} mots`;if(found.size===a.words.length)over()}
+   else{for(let i=0;i<len;i++){const k=cell(sx+ddx*i,sy+ddy*i);k.classList.add('shake','sel');setTimeout(()=>k.classList.remove('shake','sel'),450)}}}
+  if(e.target.closest('.rev')){shown=true;a.words.forEach(w=>{if(!found.has(w))mark(w)});over()}});
+};
+
+/* ======================== FRANÇAIS : TROUS, RÉÉCRITURE, DICTÉE ======================== */
+const normA=t=>String(t).replace(/[’ʼ`]/g,"'").replace(/[  ]/g,' ').replace(/\s+/g,' ').trim();
+const strip=w=>w.replace(/^[«»"“”().,;:!?…–—-]+|[«»"“”().,;:!?…–—]+$/g,'');
+const rawT=t=>normA(t).split(' ').filter(w=>strip(w)&&!/^[-–—]+$/.test(strip(w)));
+const toks=(t,low)=>normA(t).split(' ').map(w=>w.replace(/^[«»"“”().,;:!?…–—-]+|[«»"“”().,;:!?…–—]+$/g,'')).filter(w=>w&&!/^[-–—]+$/.test(w)).map(w=>low?w.toLowerCase():w);
+/* alignement mot à mot (plus longue sous-suite commune) */
+function align(ref,got){const n=ref.length,m=got.length,D=Array.from({length:n+1},()=>new Uint16Array(m+1));
+ for(let i=n-1;i>=0;i--)for(let j=m-1;j>=0;j--)D[i][j]=ref[i]===got[j]?D[i+1][j+1]+1:Math.max(D[i+1][j],D[i][j+1]);
+ const ok=new Array(n).fill(false),wrote=new Array(n).fill(null);let i=0,j=0;
+ while(i<n&&j<m){if(ref[i]===got[j]){ok[i]=true;i++;j++}else if(D[i+1][j+1]===D[i][j]){wrote[i]=got[j];i++;j++}else if(D[i+1][j]>=D[i][j+1])i++;else j++}
+ const k=ok.filter(Boolean).length;return{ok,wrote,score:n?k/Math.max(n,m):0}}
+const blanks=t=>{const out=[];t.replace(/\{([^}]+)\}/g,(m,b)=>{const k=b.indexOf('=');out.push(k>0?{opts:b.slice(0,k).split('/'),a:b.slice(k+1)}:{a:b})});return out};
+const fillT=t=>esc(t).replace(/\{([^}]+)\}/g,(m,b)=>{const k=b.indexOf('=');return `<b>${k>0?b.slice(k+1):b}</b>`});
+R.trou=(a,el)=>{let bi=0;
+ el.innerHTML=`<ol class="trl">${a.items.map((it,i)=>`<li data-i="${i}">${esc(it.t).replace(/\{([^}]+)\}/g,(m,b)=>{const k=b.indexOf('='),id=bi++;
+   if(k>0){const o=b.slice(0,k).split('/');return `<select class="tb" data-b="${id}" aria-label="Choix ${id+1}"><option value="">…</option>${o.map(x=>`<option>${x}</option>`).join('')}</select>`}
+   return `<input class="tb" data-b="${id}" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="Réponse ${id+1}" style="width:${Math.max(5,b.length+2)}ch">`})}${it.h?` <span class="hint">(${esc(it.h)})</span>`:''}</li>`).join('')}</ol>
+ <div class="row"><button class="btn ok">Vérifier mes réponses</button></div><div class="out"></div>`;
+ const B=a.items.flatMap(it=>blanks(it.t));
+ $('.ok',el).addEventListener('click',()=>{const f=$$('.tb',el);
+  if(f.some(x=>!x.value.trim())&&!el.dataset.warn){el.dataset.warn=1;toast('Il reste des cases vides. Clique encore sur « Vérifier » si tu veux corriger quand même.');return}
+  let good=0;const det=[];
+  f.forEach((x,k)=>{const exp=B[k].a,v=normA(x.value);const ok=v.toLowerCase()===normA(exp).toLowerCase();if(ok)good++;else det.push(`« ${v||'vide'} » au lieu de « ${exp} »`);
+   x.disabled=true;x.classList.add(ok?'good':'bad');if(!ok){const c=document.createElement('span');c.className='fixw';c.textContent=exp;x.after(c)}});
+  $('.ok',el).disabled=true;el.dataset.ok=1;$('.out',el).innerHTML=finish(a,good/f.length,det)});
+};
+R.rew=(a,el)=>{
+ el.innerHTML=`${a.items.map((it,i)=>`<div class="rw" data-i="${i}"><p class="rwc"><b>${i+1}.</b> ${esc(it.c)}</p><p class="rws">${esc(it.s)}</p><textarea rows="${it.long?7:2}" autocomplete="off" spellcheck="false" aria-label="Ta réécriture ${i+1}" placeholder="${it.long?'Réécris tout le texte ici':'Réécris la phrase en entier ici'}"></textarea><div class="fb"></div></div>`).join('')}
+ <div class="row"><button class="btn ok">Corriger ma réécriture</button></div><div class="out"></div>`;
+ $('.ok',el).addEventListener('click',()=>{const ta=$$('textarea',el);
+  if(ta.some(x=>!x.value.trim())&&!el.dataset.warn){el.dataset.warn=1;toast('Il reste des phrases vides. Clique encore sur « Corriger » pour terminer quand même.');return}
+  let good=0;const det=[];
+  ta.forEach((x,i)=>{const it=a.items[i],got=toks(x.value,true);
+   let best=null;it.a.forEach(ans=>{const r=align(toks(ans,true),got);if(!best||r.score>best.r.score)best={ans,r}});
+   const ok=best.r.score===1&&got.length===toks(best.ans,true).length,nk=best.r.ok.filter(v=>!v).length;if(ok)good++;else if(it.long){good+=Math.min(.9,best.r.score);det.push(`Petit texte n° ${i+1} : ${nk||1} mot${nk>1?'s':''} à corriger`)}else det.push(`${it.s} → attendu : ${it.a[0]}`);
+   x.disabled=true;const box=x.closest('.rw');box.classList.add(ok?'good':'bad');
+   const rt=rawT(best.ans);$('.fb',box).innerHTML=ok?`<p class="exp">Parfait, aucune erreur.</p>`:`<p class="exp">Correction${it.long?` : ${nk||1} mot${nk>1?'s':''} à corriger`:''}. Les mots surlignés étaient à corriger ou manquaient.</p><p class="dcor">${rt.map((w,k)=>`<span class="${best.r.ok[k]?'dw':'dw ko'}">${esc(w)}</span>`).join(' ')}</p>${it.a.length>1?`<p class="exp">Autre réponse acceptée : ${esc(it.a.find(z=>z!==best.ans)||'')}</p>`:''}`});
+  $('.ok',el).disabled=true;el.dataset.ok=1;$('.out',el).innerHTML=finish(a,good/ta.length,det)});
+};
+const TTS=('speechSynthesis' in window)?window.speechSynthesis:null;
+function frVoice(){if(!TTS)return null;const v=TTS.getVoices().filter(x=>/^fr(-|_|$)/i.test(x.lang));return v.find(x=>/fr[-_]FR/i.test(x.lang)&&/google|natural|amélie|thomas|audrey|marie|hortense|denise/i.test(x.name))||v.find(x=>/fr[-_]FR/i.test(x.lang))||v[0]||null}
+if(TTS){try{TTS.getVoices();TTS.addEventListener&&TTS.addEventListener('voiceschanged',()=>{$$('.dnov').forEach(n=>n.hidden=!!frVoice())})}catch(e){}}
+function say(t,rate){if(!TTS)return false;TTS.cancel();const u=new SpeechSynthesisUtterance(t.replace(/[«»]/g,''));u.lang='fr-FR';const v=frVoice();if(v)u.voice=v;u.rate=rate;TTS.speak(u);return true}
+R.dict=(a,el)=>{
+ const ph=normA(a.text).split(/(?<=[.!?])\s+/);let cur=0,slow=true;
+ el.innerHTML=`<div class="dplay">
+  <button class="btn dall">${IC.ear} Écouter toute la dictée</button>
+  <div class="dstep"><button class="btn ghost small dprev" aria-label="Phrase précédente">◀</button><button class="btn small drep">Écouter la phrase <span class="dn">1</span> / ${ph.length}</button><button class="btn ghost small dnext" aria-label="Phrase suivante">▶</button></div>
+  <label class="dslow"><input type="checkbox" checked> Voix lente</label>
+  <p class="exp dnov" ${TTS&&frVoice()?'hidden':''}>Pas de voix française sur cet appareil ? Essaie avec Chrome, Edge ou Safari, ou fais lire le texte par quelqu’un.</p>
+  <button class="btn ghost small dshow">Pas de son : afficher le texte pour qu’on me le lise</button><div class="dread" hidden><p class="exp">Texte à lire à voix haute par un adulte ou un camarade (l’élève ne regarde pas !). La zone d’écriture est bloquée tant que le texte est affiché.</p><p class="dtext">${esc(a.text)}</p><button class="btn small dhide">Cacher le texte et écrire</button></div></div>
+  <textarea class="dta" rows="7" autocomplete="off" autocapitalize="sentences" spellcheck="false" aria-label="Écris la dictée ici" placeholder="Écris la dictée ici…"></textarea>
+  <div class="row"><button class="btn ok">J’ai relu : corriger ma dictée</button></div><div class="fb"></div><div class="out"></div>`;
+ const R_=()=>slow?.72:.95,upd=()=>$('.dn',el).textContent=cur+1;
+ const sp=t=>{if(!say(t,R_()))toast('La lecture audio n’est pas disponible sur ce navigateur.')};
+ $('.dall',el).addEventListener('click',()=>sp(a.text));
+ $('.drep',el).addEventListener('click',()=>sp(ph[cur]));
+ $('.dnext',el).addEventListener('click',()=>{cur=Math.min(ph.length-1,cur+1);upd();sp(ph[cur])});
+ $('.dprev',el).addEventListener('click',()=>{cur=Math.max(0,cur-1);upd();sp(ph[cur])});
+ $('.dslow input',el).addEventListener('change',e=>slow=e.target.checked);
+ $('.dshow',el).addEventListener('click',()=>{$('.dread',el).hidden=false;$('.dta',el).disabled=true;$('.ok',el).disabled=true});
+ $('.dhide',el).addEventListener('click',()=>{$('.dread',el).hidden=true;if(!el.dataset.ok){$('.dta',el).disabled=false;$('.ok',el).disabled=false;$('.dta',el).focus()}});
+ $('.ok',el).addEventListener('click',()=>{const ta=$('.dta',el);
+  if(toks(ta.value).length<toks(a.text).length*.5&&!el.dataset.warn){el.dataset.warn=1;toast('Ta dictée semble incomplète. Clique encore sur « Corriger » pour terminer quand même.');return}
+  if(TTS)TTS.cancel();$('.dread',el).hidden=true;$('.dshow',el).disabled=true;
+  const ref=toks(a.text),got=toks(ta.value),r=align(ref,got),nerr=r.ok.filter(x=>!x).length;
+  ta.disabled=true;$('.ok',el).disabled=true;el.dataset.ok=1;
+  $('.fb',el).innerHTML=`<p class="exp"><b>${nerr===0?'Aucune faute, bravo !':nerr+' mot'+(nerr>1?'s':'')+' à corriger'}</b> sur ${ref.length} mots. Les mots surlignés en rose sont ceux que tu as mal écrits ou oubliés.</p><p class="dcor">${rawT(a.text).map((w,k)=>`<span class="${r.ok[k]?'dw':'dw ko'}" ${!r.ok[k]&&r.wrote[k]?`title="Tu as écrit : ${esc(r.wrote[k])}"`:''}>${esc(w)}${!r.ok[k]&&r.wrote[k]?`<small>${esc(r.wrote[k])}</small>`:''}</span>`).join(' ')}</p>`;
+  $('.out',el).innerHTML=finish(a,r.score,ref.map((w,k)=>r.ok[k]?null:(r.wrote[k]?`« ${r.wrote[k]} » au lieu de « ${w} »`:`mot oublié : « ${w} »`)).filter(Boolean))});
+};
+
+/* ======================== PAGES ======================== */
+const app=$('#app');
+function setC(e){document.documentElement.style.setProperty('--c',e?e.c:'#e5402a');document.documentElement.style.setProperty('--cs',e?e.cs:'light-dark(#fde9e5,#3a2220)')}
+function crumbs(cm){const ms=matList();$('#crumbs').innerHTML=`<button data-h="sommaire">Sommaire</button>`+(ms.length>1?ms.map(m=>`<button data-h="m-${m}" class="cm" style="--mc:${MATC[m]}">${esc(MAT[m])}</button>`).join(''):'')+ESC.map((e,i)=>ms.length>1&&e.mat!==cm?'':`<button data-h="${e.id}">${i+1}. ${esc(e.name)}</button>`).join('')+`<button data-h="diplome">Diplôme et remise</button><button data-h="prof" class="pf">Espace enseignant</button>`}
+$('#crumbs').addEventListener('click',e=>{const b=e.target.closest('[data-h]');if(b)location.hash=b.dataset.h});
+const mats=matList;
+
+function home(){setC(null);
+ app.innerHTML=`<section class="som"><h2>Sommaire</h2><p class="hand">Un peu à chaque vacances, et tu arrives prêt au brevet !</p>
+ ${mats().map(m=>`${mats().length>1?`<h3 class="mh" id="sec-${m}" style="--mc:${MATC[m]}"><span>${IC[MATI[m]]||''}</span>${esc(MAT[m])} <small>· note ${fr(noteMe(m))} / 20</small></h3>`:''}<ol class="toc">${ESC.map((e,i)=>e.mat!==m?'':(()=>{const n=e.acts.filter(a=>S.best[a.id]!=null).length,s=e.acts.reduce((t,a)=>t+starsOf(a.id),0);
+  return `<li><button data-go="${e.id}" style="--c:${e.c}"><span class="nb">${i+1}</span><span><b>${esc(e.name)}</b><small>${esc(e.comp.join(' · '))}</small></span><span class="r">${escDone(e)?'<span class="tamp">Fait !</span>':`<span class="meter" style="width:80px"><i style="width:${n/e.acts.length*100}%"></i></span>`}${n}/${e.acts.length} · ${s}&nbsp;★</span></button></li>`})()).join('')}</ol>`).join('')}
+ <ol class="toc"><li><button data-go="diplome" style="--c:#e0a800"><span class="nb">★</span><span><b>Mon diplôme et la remise de mon travail</b><small>Mon bilan, puis le fichier à déposer sur Digipad pour mon professeur</small></span><span class="r">${totStars()} / ${ALL.length*3}&nbsp;★</span></button></li></ol>
+ <div class="mode"><div class="post"><h3>Mode d’emploi</h3><ul><li>Lis d’abord l’encadré « Je retiens ».</li><li>Fais les exercices : la correction s’affiche tout de suite.</li><li>Chapitre terminé = corrigé complet débloqué.</li></ul></div>
+ <div class="post"><h3>Mon matériel</h3><ul><li>Des écouteurs pour les dictées.</li><li>Une feuille de brouillon.</li><li>30 minutes par chapitre environ.</li></ul></div>
+ <div class="post"><h3>Rendre mon travail</h3><ul><li>Tes réponses sont gardées sur cet appareil. Garde ton fichier : il te permet de tout récupérer aux prochaines vacances.</li><li>À la fin, va dans « Diplôme et remise » et télécharge ton fichier pour le déposer sur Digipad.</li></ul></div></div></section>
+ <span class="pgno">page 1</span>`;
+}
+function corBox(e){const left=e.acts.filter(a=>S.best[a.id]==null).length;
+ return left&&!prof?`<div class="corbox lock" id="corbox"><b>🔒 Corrigé du chapitre</b><span>Il se débloque quand tu as fait les ${e.acts.length} exercices. Encore ${left} exercice${left>1?'s':''} !</span></div>`
+ :`<div class="corbox" id="corbox"><b>Corrigé du chapitre</b><span>Toutes les bonnes réponses, avec tes erreurs à revoir.</span><button class="btn" data-go="corrige-${e.id}">Voir mon corrigé</button></div>`}
+function chapter(e){setC(e);const i=ESC.indexOf(e),n=e.acts.filter(a=>S.best[a.id]!=null).length;
+ app.innerHTML=`<section class="chh"><span class="tabk">${IC[e.icon]||IC.star}</span><div><p class="k">${esc(e.k)}${mats().length>1?' · '+esc(MAT[e.mat]):''}</p><h2>${esc(e.name)}</h2><p class="lead">${esc(e.ctx)}</p>
+  <div class="prg"><span class="meter"><i id="chm" style="width:${n/e.acts.length*100}%"></i></span><span id="chn">${n} / ${e.acts.length} exercices faits</span></div></div></section>
+ ${e.memo?`<section class="memo"><h3>${IC.bulb} Je retiens</h3><dl>${e.memo.map(m=>`<div><dt><mark>${esc(m[0])}</mark></dt><dd>${esc(m[1])}</dd></div>`).join('')}</dl></section>`:''}
+ ${e.link?`<p class="more"><a href="${e.link.h}" target="_blank" rel="noopener">${IC.ear} ${esc(e.link.t)} ↗</a></p>`:''}
+ ${e.acts.map((a,k)=>`<section class="ex" id="ex-${a.id}"><div class="exh" data-a="${a.id}"><span class="exn">Exercice ${k+1}</span><h3>${esc(a.n)}</h3><span class="fam">${TYP[a.t]} · ${esc(FAM[a.f])}</span><span class="sc">${stars(starsOf(a.id))}</span></div>
+  <p class="cons">${IC.pencil}<span>${esc(a.cons||(a.t==='quiz'?'Choisis la bonne réponse : la correction s’affiche tout de suite.':a.t==='rew'?'Réécris chaque phrase en entier en suivant la consigne, puis clique sur « Corriger ».':a.t==='calc'?'Pose ton calcul sur ton brouillon, écris le résultat et vérifie. Seul le premier essai compte pour les étoiles.':''))}</span></p>${a.fig?`<div class="figbox">${FIGS[a.fig]||''}</div>`:''}<div class="bx" data-body="${k}"></div></section>`).join('')}
+ ${corBox(e)}
+ <div class="navm">${i>0?`<button class="btn ghost" data-go="${ESC[i-1].id}">← ${esc(ESC[i-1].name)}</button>`:'<button class="btn ghost" data-go="sommaire">← Sommaire</button>'}${i<ESC.length-1?`<button class="btn" data-go="${ESC[i+1].id}">Chapitre suivant : ${esc(ESC[i+1].name)} →</button>`:'<button class="btn" data-go="diplome">Diplôme et remise →</button>'}</div>
+ <span class="pgno">page ${i+2}</span>`;
+ e.acts.forEach((a,k)=>R[a.t](a,$(`[data-body="${k}"]`,app)));
+}
+
+/* ---------- corrigé ---------- */
+const ans=a=>{const n2=v=>(Math.round(v*100)/100).toLocaleString('fr-FR');
+ if(a.t==='flash')return `<ul class="cl">${a.cards.map(c=>`<li><b>${esc(c[0])}</b> : ${esc(c[1])}</li>`).join('')}</ul>`;
+ if(a.t==='match')return `<ul class="cl">${a.pairs.map(p=>`<li><b>${esc(p[0])}</b> → ${esc(p[1])}</li>`).join('')}</ul>`;
+ if(a.t==='sort')return `<ul class="cl">${a.items.map(it=>`<li>${esc(it[0])} → <b>${esc(a.bins[it[1]])}</b></li>`).join('')}</ul>${a.e?`<p class="exp">${esc(a.e)}</p>`:''}`;
+ if(a.t==='order')return `<ol class="cl">${a.items.map(t=>`<li>${esc(t)}</li>`).join('')}</ol>${a.e?`<p class="exp">${esc(a.e)}</p>`:''}`;
+ if(a.t==='quiz')return `<ol class="cl">${a.qs.map(q=>`<li>${esc(q.q)}<br><b>${esc(q.o[q.a])}</b> <span class="exp">${esc(q.e)}</span></li>`).join('')}</ol>`;
+ if(a.t==='calc')return `${a.fx?`<div class="fbox"><b>${IC.calc} Les formules utiles</b><ul>${a.fx.map(f=>`<li>${esc(f)}</li>`).join('')}</ul></div>`:''}<ol class="cl">${a.qs.map(q=>`<li>${esc(q.q)}<br><b>${n2(q.a)} ${esc(q.u)}</b> <span class="fx">${esc(q.x)}</span></li>`).join('')}</ol>`;
+ if(a.t==='anag')return `<ul class="cl">${a.words.map(w=>`<li><b>${esc(w[0])}</b> : ${esc(w[1])}</li>`).join('')}</ul>`;
+ if(a.t==='ws')return `<p>${a.words.map(esc).join(' · ')}</p>`;
+ if(a.t==='trou')return `<ol class="cl">${a.items.map(it=>`<li>${fillT(it.t)}${it.h?` <span class="exp">(${esc(it.h)})</span>`:''}</li>`).join('')}</ol>`;
+ if(a.t==='rew')return `<ol class="cl">${a.items.map(it=>`<li>${esc(it.c)}<br><span class="exp">${esc(it.s)}</span><br><b>${it.a.map(esc).join('</b><br><span class="exp">ou :</span> <b>')}</b></li>`).join('')}</ol>`;
+ if(a.t==='dict')return `<p class="dtext">${esc(a.text)}</p>`;return ''};
+function corrige(e){setC(e);
+ if(!escDone(e)&&!prof){app.innerHTML=`<section class="chh"><span class="tabk">${IC[e.icon]||IC.star}</span><div><p class="k">Corrigé</p><h2>${esc(e.name)}</h2></div></section>${corBox(e)}<div class="navm"><button class="btn" data-go="${e.id}">← Retour au chapitre</button></div>`;return}
+ app.innerHTML=`<section class="chh"><span class="tabk">${IC[e.icon]||IC.star}</span><div><p class="k">${esc(e.k)} · Corrigé</p><h2>${esc(e.name)}</h2><p class="lead">${prof?'Corrigé complet (vue enseignant).':'Compare avec ce que tu as fait. Les encadrés roses montrent tes erreurs à retravailler.'}</p></div></section>
+ ${e.acts.map((a,k)=>{const d=S.det[a.id];return `<section class="ex"><div class="exh"><span class="exn">Exercice ${k+1}</span><h3>${esc(a.n)}</h3>${prof?'':`<span class="sc">${stars(starsOf(a.id))} <b>${S.best[a.id]==null?'—':Math.round(S.best[a.id]*100)+' %'}</b></span>`}</div>
+  ${a.fig?`<div class="figbox">${FIGS[a.fig]||''}</div>`:''}${!prof&&d&&d.d&&d.d.length?`<div class="errs"><b>Mes erreurs à retravailler</b><ul>${d.d.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div>`:''}<div class="bx">${ans(a)}</div></section>`}).join('')}
+ <div class="navm"><button class="btn ghost" data-go="${e.id}">← Retour au chapitre</button><button class="btn" data-go="${prof?'prof':'diplome'}">${prof?'Espace enseignant':'Diplôme et remise'} →</button></div>`;
+}
+app.addEventListener('click',ev=>{const rd=ev.target.closest('[data-redo]');if(rd){const a=ALL.find(x=>x.id===rd.dataset.redo),old=rd.closest('.bx'),nb=old.cloneNode(false);nb.removeAttribute('data-ok');nb.removeAttribute('data-checked');nb.removeAttribute('data-warn');if(window.speechSynthesis)speechSynthesis.cancel();old.replaceWith(nb);R[a.t](a,nb);nb.closest('.ex').scrollIntoView({behavior:RM?'auto':'smooth',block:'start'});return}
+ const g=ev.target.closest('[data-go]');if(g){location.hash=g.dataset.go;return}
+ if(ev.target.closest('.cp'))copy();if(ev.target.closest('.dl'))rendre(true);if(ev.target.closest('.cpw'))rendre(false)});
+
+/* ---------- diplôme et remise ---------- */
+function noteMe(m){const l=ALL.filter(a=>ESC.find(e=>e.acts.includes(a)).mat===m);return l.reduce((s,a)=>s+(S.best[a.id]||0),0)/l.length*20}
+function famScores(best){const o={};Object.keys(FAM).forEach(k=>{const l=ALL.filter(a=>a.f===k),d=l.filter(a=>best[a.id]!=null);o[k]={p:d.length?d.reduce((s,a)=>s+best[a.id],0)/d.length:null,d:d.length,n:l.length}});return o}
+function mention(){const r=totStars()/(ALL.length*3);return r>=.85?'As du français':r>=.65?'Plume confirmée':r>=.4?'Plume en progrès':'Apprenti écrivain'}
+function diplome(){setC(null);const fs=famScores(S.best),t=totStars(),left=ALL.filter(a=>S.best[a.id]==null).length;
+ app.innerHTML=`<section class="dip"><p style="font-weight:800;color:var(--mut);margin:0">Lycée Jean Hanzelet · 3e Prépa-Métiers · Cahier de vacances</p><h2>Diplôme de révisions</h2>
+ <p class="hand" style="font-size:22px;margin:10px 0 0">décerné à</p><div class="nm">${esc(S.nom||'ton prénom')}</div>
+ <span class="men">${esc(mention())} · ${t} / ${ALL.length*3} ★</span>
+ ${left?`<p class="exp" style="margin-top:12px">Encore ${left} exercice${left>1?'s':''} à faire pour compléter ton cahier.</p>`:''}
+ <div class="stamps">${ESC.map(e=>`<span class="sp ${escDone(e)?'on':''}" style="--c:${e.c}">${esc(e.name)}</span>`).join('')}</div>
+ ${mats().length>1?`<div class="bars"><h4 class="bh">Mes notes par matière</h4>${mats().map(m=>`<div class="bar"><span>${esc(MAT[m])}</span><span class="t"><i data-w="${Math.round(noteMe(m)*5)}" style="background:${MATC[m]}"></i></span><span>${fr(noteMe(m))}/20</span></div>`).join('')}</div>`:''}
+ <div class="bars">${mats().length>1?'<h4 class="bh">Mes compétences</h4>':''}${Object.keys(FAM).filter(k=>ALL.some(a=>a.f===k)).map(k=>`<div class="bar"><span>${esc(FAM[k])}</span><span class="t"><i data-w="${fs[k].p==null?0:Math.round(fs[k].p*100)}" style="background:${FAMC[k]}"></i></span><span>${fs[k].p==null?'—':Math.round(fs[k].p*100)+' %'}</span></div>`).join('')}</div>
+ <div class="sigs"><p class="sig">Mme Marie Frison<br><span>Professeure d’enseignement professionnel</span></p><p class="sig">Mme Djamila Monereau<br><span>Professeure de français</span></p></div><p class="exp" style="text-align:center;margin:4px 0 0">Lycée Jean Hanzelet</p><div class="row" style="justify-content:center"><button class="btn ghost cp">Copier mon bilan</button></div><p class="exp" id="cpm"></p></section>
+ <section class="remise"><h2>Rendre mon travail</h2>
+ <ol class="how2"><li>Vérifie ton prénom et ton nom, et ta classe.</li><li>Clique sur « Télécharger mon travail » : un fichier à ton nom s’enregistre.</li><li>Dépose ce fichier sur Digipad, dans le dossier indiqué par ton professeur.</li><li>Tu peux continuer et rendre à nouveau : ton professeur garde le fichier le plus récent.</li></ol>
+ <div class="fields"><label>Prénom et nom<input id="rnom" type="text" maxlength="60" value="${esc(S.nom)}" placeholder="Ex. : Inès Martin"></label><label>Classe<input id="rcl" type="text" maxlength="20" value="${esc(S.classe)}"></label></div>
+ <div class="row"><button class="btn dl">Télécharger mon travail</button><button class="btn ghost cpw">Copier mon travail</button></div>
+ <p class="exp" id="rmsg">${ALL.length-left} exercice${ALL.length-left>1?'s':''} fait${ALL.length-left>1?'s':''} sur ${ALL.length}. Si le téléchargement ne marche pas, clique sur « Copier mon travail » et colle le texte dans une note Digipad.</p></section>
+ <section class="remise reprise"><h2>Reprendre mon travail</h2><p>Tu changes d’appareil, ou tu reviens aux prochaines vacances et tes étoiles ont disparu ? Recharge le fichier que tu as téléchargé : tu retrouves tous tes résultats.</p><div class="row"><label class="btn ghost up">Recharger mon fichier<input type="file" id="rimp" accept=".json,.txt" hidden></label></div><p class="exp" id="rimsg" role="status"></p></section>`;
+ $('#rimp').addEventListener('change',async e=>{const f=e.target.files[0];if(!f)return;const o=parseR(await f.text());if(!o){$('#rimsg').textContent='Ce fichier n’est pas un travail de ce cahier.';return}let k=0;for(const id in o.res){const v=o.res[id];if(S.best[id]==null||v.p>S.best[id]){S.best[id]=v.p;S.det[id]={n:v.n,t:'',d:v.d};k++}}if(!S.nom.trim())S.nom=o.nom;if(o.classe&&S.classe==='3PM')S.classe=o.classe;save();nom.value=S.nom;drawCover();$('#tot').textContent=totStars();diplome();setTimeout(()=>{const m=$('#rimsg');if(m)m.textContent=k?`C’est fait : ${k} exercice${k>1?'s':''} récupéré${k>1?'s':''}.`:'Rien de nouveau : tes résultats étaient déjà à jour.'},50)});
+ $('#rnom').addEventListener('input',e=>{S.nom=e.target.value.slice(0,60);nom.value=S.nom;save()});$('#rcl').addEventListener('input',e=>{S.classe=e.target.value.slice(0,20);save()});
+ requestAnimationFrame(()=>$$('.bar i',app).forEach(i=>i.style.width=i.dataset.w+'%'));
+ if(!left)confetti();
+}
+function payload(){const res={};ALL.forEach(a=>{if(S.best[a.id]!=null)res[a.id]={p:Math.round(S.best[a.id]*1000)/1000,n:(S.det[a.id]||{}).n||1,d:(S.det[a.id]||{}).d||[]}});
+ const o={app:'cahier-3pm',v:2,nom:S.nom.trim(),classe:S.classe.trim(),date:new Date().toLocaleString('fr-FR'),ts:Date.now(),res};o.h=hsh(SEL+JSON.stringify([o.nom,o.classe,o.ts,o.res]));return o}
+async function rendre(file){const m=$('#rmsg');if(!S.nom.trim()){m.textContent='Écris d’abord ton prénom et ton nom.';$('#rnom').focus();return}
+ const o=payload(),txt=JSON.stringify(o);
+ if(file){try{const u=URL.createObjectURL(new Blob([txt],{type:'application/json'})),l=document.createElement('a');l.href=u;l.download=`Cahier-vacances_${slug(o.nom)}.json`;document.body.appendChild(l);l.click();l.remove();setTimeout(()=>URL.revokeObjectURL(u),4000);
+  m.textContent=`Fichier « Cahier-vacances_${slug(o.nom)}.json » téléchargé. Dépose-le sur Digipad. Si rien ne s’est téléchargé, utilise « Copier mon travail ».`}catch(e){m.textContent='Téléchargement impossible ici : utilise « Copier mon travail ».'}}
+ else{try{await navigator.clipboard.writeText(txt);m.textContent='Travail copié ! Colle-le dans une note Digipad, dans le dossier indiqué par ton professeur.'}catch(e){m.textContent='Copie impossible sur cet appareil : demande à ton professeur.'}}}
+async function copy(){const fs=famScores(S.best);
+ const txt=[`Cahier de vacances 3PM Français – ${S.nom||'(prénom)'}`,`Lycée Jean Hanzelet · Mme Marie Frison et Mme Djamila Monereau`,`Date : ${new Date().toLocaleDateString('fr-FR')}`,`Étoiles : ${totStars()} / ${ALL.length*3} · Mention : ${mention()}`,'',
+  ...ESC.map((e,i)=>`Chapitre ${i+1} – ${e.name} : ${e.acts.filter(a=>S.best[a.id]!=null).length}/${e.acts.length} exercices, ${e.acts.reduce((s,a)=>s+starsOf(a.id),0)} étoiles${escDone(e)?' (terminé)':''}`),'',
+  ...(mats().length>1?['Notes par matière :',...mats().map(m=>`- ${MAT[m]} : ${fr(noteMe(m))} / 20`),'']:[]),
+  'Par compétence :',...Object.keys(FAM).filter(k=>ALL.some(a=>a.f===k)).map(k=>`- ${FAM[k]} : ${fs[k].p==null?'non commencé':Math.round(fs[k].p*100)+' % ('+fs[k].d+'/'+fs[k].n+' exercices)'}`)].join('\n');
+ try{await navigator.clipboard.writeText(txt);$('#cpm').textContent='Bilan copié !'}catch(e){$('#cpm').textContent='La copie n’est pas possible sur cet appareil : fais une capture d’écran de ton diplôme.'}}
+
+/* ======================== ESPACE ENSEIGNANT ======================== */
+/* Code enseignant : seule son empreinte est écrite ici. Pour le changer, demandez une nouvelle empreinte. */
+const PROF_H='1ggn76v';
+const PK='cahier-3pm-prof';
+let PR={r:{}};try{const x=JSON.parse(localStorage.getItem(PK)||'null');if(x&&x.r)PR=x}catch(e){}
+const psave=()=>{try{localStorage.setItem(PK,JSON.stringify(PR))}catch(e){}};
+let pm='fr',pdet=null;
+const col=p=>p==null?'var(--soft)':p>=.8?'#2e9e63':p>=.6?'#8cc152':p>=.4?'#f2b70c':'#e5533d';
+const pct=p=>p==null?'—':Math.round(p*100)+' %';
+function parseR(t){t=String(t||'').trim();const i=t.indexOf('{'),j=t.lastIndexOf('}');if(i<0||j<i)return null;
+ try{const o=JSON.parse(t.slice(i,j+1));if(!o||o.app!=='cahier-3pm'||typeof o.res!=='object')return null;
+  const res={};for(const k in o.res){const v=o.res[k];if(ALL.some(a=>a.id===k)&&v&&typeof v.p==='number')res[k]={p:Math.max(0,Math.min(1,v.p)),n:+v.n||1,d:Array.isArray(v.d)?v.d.slice(0,12).map(x=>String(x).slice(0,220)):[]}}
+  return {nom:String(o.nom||'Sans nom').slice(0,60),classe:String(o.classe||'').slice(0,20),date:String(o.date||'').slice(0,30),ts:+o.ts||0,res,ok:o.h===hsh(SEL+JSON.stringify([o.nom,o.classe,o.ts,o.res]))}}catch(e){return null}}
+function addR(o){const k=slug(o.nom).toLowerCase()+'|'+slug(o.classe).toLowerCase(),old=PR.r[k];if(!old||o.ts>=old.ts)PR.r[k]=o;psave()}
+function noteOf(r,m){const l=ALL.filter(a=>ESC.find(e=>e.acts.includes(a)).mat===m);return l.reduce((s,a)=>s+(r.res[a.id]?r.res[a.id].p:0),0)/l.length*20}
+function profPage(){setC(null);
+ if(!prof){app.innerHTML=`<section class="som"><h2>Espace enseignant</h2><p class="hand">Réservé aux professeurs.</p><div class="fields" style="max-width:420px"><label>Code enseignant<input id="pcode" type="password" autocomplete="off"></label></div><div class="row"><button class="btn" id="pgo">Entrer</button></div><p class="exp" id="pmsg"></p></section>`;
+  const go=()=>{if(hsh(SEL+$('#pcode').value.trim())===PROF_H){prof=true;try{sessionStorage.setItem('cahier-prof-3pm','1')}catch(e){}profPage()}else{$('#pmsg').textContent='Code incorrect.';$('#pcode').classList.add('shake');setTimeout(()=>{const x=$('#pcode');if(x)x.classList.remove('shake')},400)}};
+  $('#pgo').addEventListener('click',go);$('#pcode').addEventListener('keydown',e=>{if(e.key==='Enter')go()});return}
+ const R0=Object.values(PR.r).sort((a,b)=>a.classe.localeCompare(b.classe)||a.nom.localeCompare(b.nom));
+ const ch=ESC.filter(e=>e.mat===pm),acts=ch.flatMap(e=>e.acts);
+ const chP=(r,e)=>{const d=e.acts.filter(a=>r.res[a.id]);return d.length?d.reduce((s,a)=>s+r.res[a.id].p,0)/d.length:null};
+ const famP=(r,f)=>{const l=acts.filter(a=>a.f===f&&r.res[a.id]);return l.length?l.reduce((s,a)=>s+r.res[a.id].p,0)/l.length:null};
+ const fams=Object.keys(FAM).filter(f=>acts.some(a=>a.f===f));
+ const exS=acts.map(a=>{const l=R0.filter(r=>r.res[a.id]);const errs={};l.forEach(r=>(r.res[a.id].d||[]).forEach(x=>{const k=x.replace(/\s*\(attendu.*$/,'').slice(0,120);errs[k]=(errs[k]||0)+1}));return{a,e:ESC.find(e=>e.acts.includes(a)),n:l.length,p:l.length?l.reduce((s,r)=>s+r.res[a.id].p,0)/l.length:null,top:Object.entries(errs).sort((x,y)=>y[1]-x[1]).slice(0,3)}}).filter(x=>x.n).sort((x,y)=>x.p-y.p).slice(0,6);
+ app.innerHTML=`<section class="pfh"><h2>Espace enseignant</h2><p class="lead">Importez les fichiers déposés par les élèves sur Digipad : la correction et la note sont calculées automatiquement. Les données restent sur cet ordinateur.</p>
+ <div class="mtabs">${mats().map(m=>`<button data-m="${m}" aria-pressed="${m===pm}">${esc(MAT[m])}</button>`).join('')}</div></section>
+ <section class="pbox"><h3>1. Récupérer les travaux</h3><div class="row"><label class="btn up">Importer des fichiers<input type="file" id="pimp" accept=".json,.txt" multiple hidden></label><button class="btn ghost" id="ppt">Coller un travail copié</button></div>
+  <div id="ppa" hidden><textarea id="ptx" rows="4" placeholder="Collez ici le texte copié par l’élève"></textarea><div class="row"><button class="btn small" id="pok">Ajouter ce travail</button></div></div><p class="exp" id="pim">${R0.length} ${R0.length>1?'travaux reçus':'travail reçu'}.</p></section>
+ ${R0.length?`<section class="pbox"><h3>2. Notes de la classe · ${esc(MAT[pm])}</h3><div class="scroll"><table class="pt"><thead><tr><th>Élève</th><th>Classe</th><th>Rendu le</th>${ch.map(e=>`<th title="${esc(e.name)}">Ch. ${ESC.indexOf(e)+1}</th>`).join('')}<th>Faits</th><th>Note /20</th><th></th></tr></thead><tbody>
+  ${R0.map(r=>{const k=Object.keys(PR.r).find(x=>PR.r[x]===r),nd=acts.filter(a=>r.res[a.id]).length;return `<tr><td><b>${esc(r.nom)}</b>${r.ok?'':' <span class="warn" title="Le fichier semble avoir été modifié à la main">⚠ modifié ?</span>'}</td><td>${esc(r.classe)}</td><td>${esc(r.date)}</td>${ch.map(e=>{const p=chP(r,e);return `<td class="hc" style="--h:${col(p)}">${pct(p)}</td>`}).join('')}<td>${nd}/${acts.length}</td><td><b>${fr(noteOf(r,pm))}</b></td><td><button class="btn ghost small" data-det="${esc(k)}">Détail</button></td></tr>`}).join('')}</tbody></table></div>
+  <p class="exp">Note = moyenne de tous les exercices de la matière ramenée sur 20. Un exercice non fait compte 0. Couleurs : <span class="lg" style="--h:#2e9e63">80 % et +</span> <span class="lg" style="--h:#8cc152">60 – 79 %</span> <span class="lg" style="--h:#f2b70c">40 – 59 %</span> <span class="lg" style="--h:#e5533d">moins de 40 %</span></p>
+  <div class="row"><button class="btn" id="pcsv">Télécharger les notes (Excel)</button><button class="btn ghost" id="pcp">Copier les notes</button><span class="exp" id="pcm"></span></div></section>
+ <section class="pbox"><h3>3. Lacunes par compétence</h3><p class="exp">Taux de réussite moyen de chaque élève sur les exercices faits, par compétence.</p><div class="scroll"><table class="pt"><thead><tr><th>Élève</th>${fams.map(f=>`<th>${esc(FAM[f])}</th>`).join('')}<th>À retravailler en priorité</th></tr></thead><tbody>
+  ${R0.map(r=>{const ps=fams.map(f=>[f,famP(r,f)]);const low=ps.filter(x=>x[1]!=null&&x[1]<.6).sort((a,b)=>a[1]-b[1]);return `<tr><td><b>${esc(r.nom)}</b></td>${ps.map(x=>`<td class="hc" style="--h:${col(x[1])}">${pct(x[1])}</td>`).join('')}<td>${low.length?low.map(x=>esc(FAM[x[0]])).join(', '):'<span class="exp">Rien d’alarmant</span>'}</td></tr>`}).join('')}
+  <tr class="avg"><td><b>Moyenne de la classe</b></td>${fams.map(f=>{const l=R0.map(r=>famP(r,f)).filter(x=>x!=null);const p=l.length?l.reduce((s,x)=>s+x,0)/l.length:null;return `<td class="hc" style="--h:${col(p)}">${pct(p)}</td>`}).join('')}<td></td></tr></tbody></table></div></section>
+ <section class="pbox"><h3>4. Les exercices les moins réussis par la classe</h3>${exS.length?`<ol class="worst">${exS.map(x=>`<li><b>Ch. ${ESC.indexOf(x.e)+1} · ${esc(x.a.n)}</b> <span class="hc pill" style="--h:${col(x.p)}">${pct(x.p)}</span> <span class="exp">(${x.n} élève${x.n>1?'s':''})</span>${x.top.length?`<ul>${x.top.map(t=>`<li>${esc(t[0])} <span class="exp">— ${t[1]} élève${t[1]>1?'s':''}</span></li>`).join('')}</ul>`:''}</li>`).join('')}</ol>`:'<p class="exp">Pas encore de données.</p>'}</section>
+ <div id="pdet"></div>
+ <section class="pbox"><h3>Gestion</h3><div class="row"><button class="btn ghost" id="pclr">Effacer tous les travaux importés</button><span class="exp" id="pcl"></span></div></section>`:''}
+ <section class="pbox"><h3>Corrigés complets</h3><div class="row">${ch.map(e=>`<button class="btn ghost small" data-go="corrige-${e.id}">Ch. ${ESC.indexOf(e)+1} · ${esc(e.name)}</button>`).join('')}</div><div class="row"><button class="btn ghost small" id="pout">Fermer l’espace enseignant</button></div></section>`;
+ if(pdet&&PR.r[pdet])showDet(pdet);
+}
+function showDet(k){const r=PR.r[k];pdet=k;const box=$('#pdet');if(!box||!r)return;
+ box.innerHTML=`<section class="pbox det"><h3>Détail · ${esc(r.nom)} <span class="exp">(${esc(r.classe)}, rendu le ${esc(r.date)})</span></h3><p><b>Note : ${fr(noteOf(r,pm))} / 20</b> en ${esc(MAT[pm])}</p>
+ ${ESC.filter(e=>e.mat===pm).map(e=>`<h4>Ch. ${ESC.indexOf(e)+1} · ${esc(e.name)}</h4><div class="scroll"><table class="pt"><thead><tr><th>Exercice</th><th>Réussite</th><th>Essais</th><th>Erreurs à retravailler</th></tr></thead><tbody>${e.acts.map((a,i)=>{const x=r.res[a.id];return `<tr><td>${i+1}. ${esc(a.n)}</td><td class="hc" style="--h:${col(x?x.p:null)}">${x?pct(x.p):'non fait'}</td><td>${x?x.n:''}</td><td>${x&&x.d.length?`<ul class="dl2">${x.d.map(d=>`<li>${esc(d)}</li>`).join('')}</ul>`:x?'<span class="exp">Aucune</span>':''}</td></tr>`}).join('')}</tbody></table></div>`).join('')}
+ <div class="row"><button class="btn ghost small" id="pdc">Fermer le détail</button><button class="btn ghost small" data-del="${esc(k)}">Supprimer ce travail</button></div></section>`;
+ box.scrollIntoView({behavior:RM?'auto':'smooth',block:'start'})}
+function csv(sep){const ch=ESC.filter(e=>e.mat===pm);const rows=[['Élève','Classe','Rendu le',...ch.map(e=>'Ch. '+(ESC.indexOf(e)+1)+' '+e.name+' (%)'),'Exercices faits','Note /20']];
+ Object.values(PR.r).sort((a,b)=>a.nom.localeCompare(b.nom)).forEach(r=>{const acts=ch.flatMap(e=>e.acts);rows.push([r.nom,r.classe,r.date,...ch.map(e=>{const d=e.acts.filter(a=>r.res[a.id]);return d.length?Math.round(d.reduce((s,a)=>s+r.res[a.id].p,0)/d.length*100):''}),acts.filter(a=>r.res[a.id]).length+'/'+acts.length,fr(noteOf(r,pm))])});
+ return rows.map(r=>r.map(c=>sep===';'?'"'+String(c).replace(/"/g,'""')+'"':String(c)).join(sep)).join('\r\n')}
+app.addEventListener('click',async ev=>{if(!prof)return;const t=ev.target;
+ const m=t.closest('[data-m]');if(m){pm=m.dataset.m;pdet=null;profPage();return}
+ const d=t.closest('[data-det]');if(d){showDet(d.dataset.det);return}
+ const dl=t.closest('[data-del]');if(dl){if(dl.dataset.sure!=='1'){dl.dataset.sure='1';dl.textContent='Cliquer encore pour confirmer';return}delete PR.r[dl.dataset.del];psave();pdet=null;profPage();return}
+ if(t.closest('#pdc')){pdet=null;$('#pdet').innerHTML='';return}
+ if(t.closest('#ppt')){$('#ppa').hidden=!$('#ppa').hidden;return}
+ if(t.closest('#pok')){const o=parseR($('#ptx').value);if(o){addR(o);profPage();$('#pim').textContent=`Travail de ${o.nom} ajouté.`}else $('#pim').textContent='Texte non reconnu : demandez à l’élève d’utiliser « Copier mon travail ».';return}
+ if(t.closest('#pcsv')){try{const u=URL.createObjectURL(new Blob(['﻿'+csv(';')],{type:'text/csv'})),l=document.createElement('a');l.href=u;l.download=`Notes_cahier_${slug(MAT[pm])}.csv`;document.body.appendChild(l);l.click();l.remove();$('#pcm').textContent='Fichier téléchargé (s’ouvre dans Excel).'}catch(e){$('#pcm').textContent='Téléchargement impossible : utilisez « Copier les notes ».'}return}
+ if(t.closest('#pcp')){try{await navigator.clipboard.writeText(csv('\t'));$('#pcm').textContent='Notes copiées : collez-les dans Excel.'}catch(e){$('#pcm').textContent='Copie impossible.'}return}
+ const c=t.closest('#pclr');if(c){if(c.dataset.sure!=='1'){c.dataset.sure='1';c.textContent='Cliquer encore pour tout effacer';return}PR={r:{}};psave();pdet=null;profPage();return}
+ if(t.closest('#pout')){prof=false;try{sessionStorage.removeItem('cahier-prof-3pm')}catch(e){}location.hash='sommaire'}});
+app.addEventListener('change',async ev=>{if(ev.target.id!=='pimp')return;let n=0,bad=0;
+ for(const f of ev.target.files){const o=parseR(await f.text().catch(()=>''));if(o){addR(o);n++}else bad++}
+ profPage();$('#pim').textContent=`${n} ${n>1?'travaux importés':'travail importé'}`+(bad?`, ${bad} fichier${bad>1?'s':''} non reconnu${bad>1?'s':''}`:'')+'.'});
+
+function route(){const h=location.hash.slice(1);const ce=ESC.find(x=>x.id===h||'corrige-'+x.id===h);crumbs(h.startsWith('m-')?h.slice(2):ce?ce.mat:'fr');$$('#crumbs button').forEach(b=>b.setAttribute('aria-current',b.dataset.h===(h||'sommaire')||(h.startsWith('corrige-')&&b.dataset.h===h.slice(8))));
+ const e=ESC.find(x=>x.id===h),c=h.startsWith('corrige-')&&ESC.find(x=>x.id===h.slice(8));
+ if(e)chapter(e);else if(c)corrige(c);else if(h==='diplome')diplome();else if(h==='prof')profPage();else home();
+ if(h.startsWith('m-')){const sec=$('#sec-'+h.slice(2));if(sec){sec.scrollIntoView({behavior:RM?'auto':'smooth',block:'start'});return}}
+ if(h&&h!=='sommaire'){const y=$('.desk').getBoundingClientRect().top+scrollY-6;scrollTo({top:y,behavior:RM?'auto':'smooth'})}}
+addEventListener('hashchange',route);
+drawCover();$('#tot').textContent=totStars();route();
+}
+</script>
+</body>
+</html>
